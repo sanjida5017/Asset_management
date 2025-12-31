@@ -1,0 +1,150 @@
+@model AssetManagement.DataModel.Employee
+
+@{
+    ViewData["Title"] = "Create Employee";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Insert Employee Info</h1>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h4 class="card-title">Employee Details</h4>
+    </div>
+    <div class="card-body">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label asp-for="EmployeeId" class="form-label"></label>
+                    <input asp-for="EmployeeId" class="form-control" />
+                    <span asp-validation-for="EmployeeId" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="FullName" class="form-label"></label>
+                    <input asp-for="FullName" class="form-control" />
+                    <span asp-validation-for="FullName" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="Email" class="form-label"></label>
+                    <input asp-for="Email" class="form-control" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="Phone" class="form-label"></label>
+                    <input asp-for="Phone" class="form-control" />
+                    <span asp-validation-for="Phone" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="NID" class="form-label"></label>
+                    <input asp-for="NID" class="form-control" />
+                    <span asp-validation-for="NID" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="Address" class="form-label"></label>
+                    <input asp-for="Address" class="form-control" />
+                    <span asp-validation-for="Address" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="Birthdate" class="form-label"></label>
+                    <input asp-for="Birthdate" class="form-control" value="2001-01-01" />
+                    <span asp-validation-for="Birthdate" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="Gender" class="form-label"></label>
+                    <select asp-for="Gender" class="form-control">
+                        <option value="">-- Select Gender --</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <span asp-validation-for="Gender" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="Age" class="form-label"></label>
+                    <input asp-for="Age" class="form-control" />
+                    <span asp-validation-for="Age" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="Department.DepartmentName" class="form-label">Department</label>
+                    <select asp-for="DepartmentId" class="form-control" asp-items="ViewBag.DepartmentId">
+                        <option value="">-- Select Department --</option>
+                    </select>
+                    <span asp-validation-for="Department.DepartmentName" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <label asp-for="JobTitle" class="form-label"></label>
+                    <input asp-for="JobTitle" class="form-control" />
+                    <span asp-validation-for="JobTitle" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-check">
+                        <input class="form-check-input" asp-for="IsActive" />
+                        <label class="form-check-label" asp-for="IsActive">
+                            @Html.DisplayNameFor(model => model.IsActive)
+                        </label>
+                    </div>
+                </div>
+                <div class="col-12 d-flex justify-content-end mt-4">
+                    <button type="submit" id="submitButton" class="btn btn-primary me-2">Create</button>
+                    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    <script>
+        document.getElementById("Birthdate").addEventListener("change", function () {
+            var birthdate = new Date(this.value);
+            var today = new Date();
+            var age = today.getFullYear() - birthdate.getFullYear();
+            var m = today.getMonth() - birthdate.getMonth();
+            if (m < 0 || (m === 0 && today.getDate() < birthdate.getDate())) {
+                age--;
+            }
+            document.getElementById("Age").value = age;
+        });
+    </script>
+    <script>
+        $(document).ready(function () {
+            // Function to check if the form is valid
+            function isFormValid() {
+                return $("form").valid();
+            }
+
+            // Initially disable the submit button
+            if (!$("form").valid()) {
+                $("#submitButton").prop("disabled", true);
+            }
+
+            // Add event listeners to all form fields
+            $("form :input").on("keyup change", function () {
+                $("#submitButton").prop("disabled", !isFormValid());
+            });
+
+            // NID validation
+            $("#NID").on("keyup", function () {
+                var nid = $(this).val();
+                var nidError = $("#nid-error");
+
+                if (nid.length > 0) {
+                    if (nid.length < 8) {
+                        nidError.text("NID must be at least 8 digits long.");
+                    } else if (!/^\d+$/.test(nid)) {
+                        nidError.text("NID must contain only digits.");
+                    } else if (/^(\d)\1+$/.test(nid)) {
+                        nidError.text("NID cannot be all the same number.");
+                    } else {
+                        nidError.text("");
+                    }
+                } else {
+                    nidError.text("NID is required.");
+                }
+            });
+        });
+    </script>
+}

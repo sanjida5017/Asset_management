@@ -1,0 +1,49 @@
+@model AssetManagement.DataModel.Asset
+
+@{
+    ViewData["Title"] = "Asset Details";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Asset Details</h1>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h4 class="card-title">@Model.Brand @Model.Model</h4>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Category)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Category)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PurchaseDate)</dt>
+            <dd class="col-sm-9">@(Model.PurchaseDate.HasValue ? Model.PurchaseDate.Value.ToString("yyyy-MM-dd") : "")</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Supplier)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Supplier)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PurchasePrice)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.PurchasePrice)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.WarrantyEndDate)</dt>
+            <dd class="col-sm-9">@(Model.WarrantyEndDate.HasValue ? Model.WarrantyEndDate.Value.ToString("yyyy-MM-dd") : "")</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Quantity)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Quantity)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Status)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Status)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Notes)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Notes)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.IsActive)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.IsActive)</dd>
+        </dl>
+    </div>
+    <div class="card-footer">
+        <a asp-action="Edit" asp-route-id="@Model.AssetId" class="btn btn-primary">Edit</a>
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>

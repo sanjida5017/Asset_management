@@ -1,0 +1,34 @@
+@model AssetManagement.DataModel.Department
+
+@{
+    ViewData["Title"] = "Department Details";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Department Details</h1>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h4 class="card-title">@Model.DepartmentName</h4>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.DepartmentCode)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.DepartmentCode)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Description)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Description)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.IsActive)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.IsActive)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.CreationDate)</dt>
+            <dd class="col-sm-9">@(Model.CreationDate.HasValue ? Model.CreationDate.Value.ToString("yyyy-MM-dd") : "")</dd>
+        </dl>
+    </div>
+    <div class="card-footer">
+        <a asp-action="Edit" asp-route-id="@Model.DepartmentId" class="btn btn-primary">Edit</a>
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>

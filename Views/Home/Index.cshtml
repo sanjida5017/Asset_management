@@ -1,0 +1,72 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Dashboard</h1>
+    <div class="btn-toolbar mb-2 mb-md-0">
+       
+       
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-4 mb-4">
+        <div class="card text-white h-100" style="background-color: #24dc52;">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5 class="card-title">Total Assets</h5>
+                        <h2 class="card-text">@ViewData["TotalAssets"]</h2>
+                    </div>
+                    <i class="bi bi-box-seam" style="font-size: 3rem;"></i>
+                </div>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+                <a href="#" class="text-white">View Details</a>
+                <i class="bi bi-arrow-right-circle"></i>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card text-white h-100" style="background-color: lightblue;">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5 class="card-title">Employees</h5>
+                        <h2 class="card-text">@ViewData["TotalEmployees"]</h2>
+                    </div>
+                    <i class="bi bi-people" style="font-size: 3rem;"></i>
+                </div>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+                <a href="#" class="text-white">View Details</a>
+                <i class="bi bi-arrow-right-circle"></i>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card text-white h-100" style="background-color: darkblue;">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5 class="card-title">Departments</h5>
+                        <h2 class="card-text">@ViewData["TotalDepartments"]</h2>
+                    </div>
+                    <i class="bi bi-building" style="font-size: 3rem;"></i>
+                </div>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+                <a href="#" class="text-white">View Details</a>
+                <i class="bi bi-arrow-right-circle"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<h2 class="mt-4">Recent Activity</h2>
+<div class="card">
+    <div class="card-body">
+        <p>This area can be used to display a log of recent activities, such as asset assignments, status changes, or new additions. A simple list or table can be used to present this information in a clear and concise manner.</p>
+    </div>
+</div>

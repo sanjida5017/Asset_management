@@ -1,0 +1,25 @@
+/*
+ * Enforce full height on the root elements and body
+ * This is the common practice for reliable sticky footer setups
+ */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/*
+ * Use Flexbox on the body to stack header, content, and footer vertically
+ */
+body {
+    display: flex;
+    flex-direction: column;
+    /* You can also use min-height: 100vh; instead of height: 100%; and the body classes */
+}
+
+/*
+ * The element wrapping the main content must grow to fill available space
+ * This is usually the container directly holding the header/main/footer siblings
+ */
+.main-content-wrapper {
+    flex-grow: 1;
+}

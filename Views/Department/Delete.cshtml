@@ -1,0 +1,48 @@
+@model AssetManagement.DataModel.Department
+
+@{
+    ViewData["Title"] = "Delete Department";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Delete Department</h1>
+</div>
+
+<div class="alert alert-warning">
+    <strong>Warning!</strong> Are you sure you want to deactivate this department? This action will perform a soft delete (marking it inactive) to preserve historical data.
+    If you wish to permanently delete it, use the Hard Delete option below.
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h4 class="card-title">@Model.DepartmentName</h4>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.DepartmentCode)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.DepartmentCode)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Description)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Description)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.IsActive)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.IsActive)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.CreationDate)</dt>
+            <dd class="col-sm-9">@(Model.CreationDate.HasValue ? Model.CreationDate.Value.ToString("yyyy-MM-dd") : "")</dd>
+        </dl>
+    </div>
+    <div class="card-footer">
+        <form asp-action="Delete" method="post" style="display:inline-block;">
+            <input type="hidden" asp-for="DepartmentId" />
+            <button type="submit" class="btn btn-warning">Deactivate (Soft Delete)</button>
+        </form>
+
+        <form asp-action="HardDelete" method="post" style="display:inline-block;">
+            <input type="hidden" asp-for="DepartmentId" />
+            <button type="submit" class="btn btn-danger" onclick="return confirm('WARNING: Are you sure you want to PERMANENTLY delete this department? This action CANNOT be undone and will delete all related records that depend on it.');">Hard Delete</button>
+        </form>
+        
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </div>
+</div>
