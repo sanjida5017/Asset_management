@@ -146,7 +146,7 @@ namespace AssetManagement.Controllers
             }
 
             var department = await _context.Departments
-                .FirstOrDefaultAsync(m => m.DepartmentId == id.Value && m.IsActive);
+                .FirstOrDefaultAsync(m => m.DepartmentId == id.Value);
             if (department == null)
             {
                 return NotFound();

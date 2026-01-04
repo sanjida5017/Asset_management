@@ -2,14 +2,84 @@
     ViewData["Title"] = "Home Page";
 }
 
-<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-    <h1 class="h2">Dashboard</h1>
-    <div class="btn-toolbar mb-2 mb-md-0">
-       
-       
-    </div>
+<style>
+    /* ========= HERO SECTION ========= */
+    .hero-section {
+        background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.75)), url('/images/assetimage1.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color: white;
+        padding: 90px 20px;
+        border-radius: 12px;
+        margin-bottom: 50px;
+        text-align: center;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    .hero-title {
+        font-size: 3rem;
+        font-weight: 800;
+        margin-bottom: 15px;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+        max-width: 720px;
+        margin: 0 auto 35px auto;
+        color: #e5e7eb;
+    }
+
+    .btn-hero {
+        padding: 14px 34px;
+        border-radius: 50px;
+        font-weight: 700;
+        text-decoration: none;
+        margin: 5px;
+        display: inline-block;
+        transition: all 0.3s ease;
+    }
+
+    .btn-primary-hero {
+        background-color: #2563eb;
+        color: white;
+        border: 2px solid #2563eb;
+    }
+
+        .btn-primary-hero:hover {
+            background-color: #1e40af;
+            border-color: #1e40af;
+            transform: translateY(-3px);
+        }
+
+    .btn-secondary-hero {
+        background-color: transparent;
+        color: white;
+        border: 2px solid white;
+    }
+
+        .btn-secondary-hero:hover {
+            background-color: white;
+            color: #0f172a;
+        }
+</style>
+
+<!-- HERO -->
+<div class="hero-section">
+    <h1 class="hero-title">IT Asset Management System</h1>
+    <p class="hero-subtitle">
+        Centralized tracking, lifecycle management, and accountability for your entire IT infrastructure.
+    </p>
+
+   
 </div>
 
+<!-- DASHBOARD HEADER -->
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Dashboard</h1>
+</div>
+
+<!-- METRIC CARDS -->
 <div class="row">
     <div class="col-md-4 mb-4">
         <div class="card text-white h-100" style="background-color: #24dc52;">
@@ -23,11 +93,12 @@
                 </div>
             </div>
             <div class="card-footer d-flex justify-content-between">
-                <a href="#" class="text-white">View Details</a>
+                <a asp-controller="Asset" asp-action="Index" class="text-white">View Details</a>
                 <i class="bi bi-arrow-right-circle"></i>
             </div>
         </div>
     </div>
+
     <div class="col-md-4 mb-4">
         <div class="card text-white h-100" style="background-color: lightblue;">
             <div class="card-body">
@@ -40,11 +111,12 @@
                 </div>
             </div>
             <div class="card-footer d-flex justify-content-between">
-                <a href="#" class="text-white">View Details</a>
+                <a asp-controller="Employee" asp-action="Index" class="text-white">View Details</a>
                 <i class="bi bi-arrow-right-circle"></i>
             </div>
         </div>
     </div>
+
     <div class="col-md-4 mb-4">
         <div class="card text-white h-100" style="background-color: darkblue;">
             <div class="card-body">
@@ -57,16 +129,64 @@
                 </div>
             </div>
             <div class="card-footer d-flex justify-content-between">
-                <a href="#" class="text-white">View Details</a>
+                <a asp-controller="Department" asp-action="Index" class="text-white">View Details</a>
                 <i class="bi bi-arrow-right-circle"></i>
             </div>
         </div>
     </div>
 </div>
 
+<!-- RECENT ACTIVITY -->
 <h2 class="mt-4">Recent Activity</h2>
 <div class="card">
     <div class="card-body">
-        <p>This area can be used to display a log of recent activities, such as asset assignments, status changes, or new additions. A simple list or table can be used to present this information in a clear and concise manner.</p>
+        <p>
+            This area can be used to display a log of recent activities, such as asset assignments,
+            status changes, or new additions.
+        </p>
+    </div>
+</div>
+
+<!-- IT ASSET OVERVIEW -->
+<h2 class="mt-5">IT Asset Management Overview</h2>
+<p class="text-muted">
+    Centralized tracking, lifecycle management, and accountability for IT infrastructure.
+</p>
+
+<div class="row g-4 mt-2">
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="~/images/assetimage1.png" class="card-img-top" alt="End User Devices">
+            <div class="card-body">
+                <h5 class="card-title">End-User Devices</h5>
+                <p class="card-text">
+                    Laptops, desktops, monitors, and peripherals assigned to employees.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="~/images/assetimage2.jpg" class="card-img-top" alt="Servers and Data Center">
+            <div class="card-body">
+                <h5 class="card-title">Servers & Data Center</h5>
+                <p class="card-text">
+                    Physical and virtual servers tracked by warranty, status, and lifecycle.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="~/images/assetimage3.jpg" class="card-img-top" alt="Network Infrastructure">
+            <div class="card-body">
+                <h5 class="card-title">Network Infrastructure</h5>
+                <p class="card-text">
+                    Routers, switches, firewalls, and access points.
+                </p>
+            </div>
+        </div>
     </div>
 </div>

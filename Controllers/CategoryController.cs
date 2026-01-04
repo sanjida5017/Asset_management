@@ -154,6 +154,16 @@ namespace AssetManagement.Controllers
             var category = await _context.Categories.FindAsync(id);
             if (category != null)
             {
+                // Check if any assets are assigned to this category
+                // Assuming Asset model has a 'Category' string property that matches CategoryName
+                var hasAssets = await _context.Assets.AnyAsync(a => a.Category == category.CategoryName);
+
+                if (hasAssets)
+                {
+                    ModelState.AddModelError(string.Empty, "Cannot delete this category because it has associated assets.");
+                    return View("Delete", category);
+                }
+
                 _context.Categories.Remove(category);
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));

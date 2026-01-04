@@ -88,7 +88,76 @@ body {
     border-color: transparent;
     box-shadow: 0 0 0 3px rgba(255, 255, 255, .25);
 }
+/* ================================
+   IT ASSET MANAGEMENT ENHANCEMENTS
+   ================================ */
+
+/* Dashboard cards (assets overview) */
+.card {
+    border-radius: 0.5rem;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+/* Asset images inside cards */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* IT asset carousel images */
+.carousel img {
+    height: 420px;
+    object-fit: cover;
+}
+
+/* Improve dashboard spacing */
+main h2 {
+    font-weight: 600;
+}
+
+/* Sidebar icons spacing */
+.sidebar .nav-link i {
+    margin-right: 8px;
+    font-size: 1.1rem;
+}
+
+/* Active sidebar item highlight */
+.sidebar .nav-link.active {
+    background-color: rgba(36, 112, 220, 0.1);
+    border-left: 4px solid #2470dc;
+}
+
+/* Dashboard metric cards */
+.card.text-white h2 {
+    font-weight: 700;
+}
+
+/* Footer refinement */
+.footer-custom {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        height: auto;
+    }
+
+    .card-img-top {
+        height: 180px;
+    }
+
+    .carousel img {
+        height: 280px;
+    }
+}
+
 
 .footer-custom {
     text-align: center;
-}
+} 

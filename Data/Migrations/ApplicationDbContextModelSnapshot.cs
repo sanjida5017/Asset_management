@@ -70,7 +70,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasKey("AssetId");
 
-                    b.ToTable("Assets");
+                    b.ToTable("Assets", (string)null);
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.Category", b =>
@@ -88,7 +88,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasKey("CategoryId");
 
-                    b.ToTable("Categories");
+                    b.ToTable("Categories", (string)null);
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.Department", b =>
@@ -114,7 +114,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasKey("DepartmentId");
 
-                    b.ToTable("Departments");
+                    b.ToTable("Departments", (string)null);
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.DistributedAsset", b =>
@@ -149,7 +149,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasIndex("EmployeeId");
 
-                    b.ToTable("DistributedAssets");
+                    b.ToTable("DistributedAssets", (string)null);
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.Employee", b =>
@@ -201,7 +201,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasIndex("DepartmentId");
 
-                    b.ToTable("Employees");
+                    b.ToTable("Employees", (string)null);
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.Notification", b =>
@@ -228,7 +228,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasKey("NotificationId");
 
-                    b.ToTable("Notifications");
+                    b.ToTable("Notifications", (string)null);
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.QRCode", b =>
@@ -256,7 +256,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasIndex("AssetId");
 
-                    b.ToTable("QRCodes");
+                    b.ToTable("QRCodes", (string)null);
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
