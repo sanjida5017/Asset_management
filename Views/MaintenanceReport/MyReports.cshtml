@@ -1,0 +1,39 @@
+@model IEnumerable<AssetManagement.DataModel.MaintenanceReport>
+
+@{
+    ViewData["Title"] = "My Maintenance Reports";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">My Maintenance Reports</h1>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Asset</th>
+            <th>Work Done</th>
+            <th>Cost</th>
+            <th>Date</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.MaintenanceRequest.Asset.Brand)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.WorkDone)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Cost)
+            </td>
+            <td>
+                <!-- Assuming there is a date field, if not, we can omit it or add one later -->
+                @* @Html.DisplayFor(modelItem => item.ReportDate) *@
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

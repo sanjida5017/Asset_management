@@ -1,229 +1,110 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+﻿using AssetManagement.Data;
+using AssetManagement.DataModel;
+using AssetManagement.Hubs;
+using AssetManagement.Services;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
-using Microsoft.EntityFrameworkCore;
-using AssetManagement.Data;
-using AssetManagement.DataModel;
-using AssetManagement.Services;
 using Microsoft.AspNetCore.SignalR;
-using AssetManagement.Hubs;
+using Microsoft.EntityFrameworkCore;
+using System.Security.Claims;
 
 namespace AssetManagement.Controllers
 {
-    [Authorize]
+    [Authorize(Roles = "Admin")]
     public class EmployeeController : Controller
     {
         private readonly ApplicationDbContext _context;
         private readonly NotificationService _notificationService;
         private readonly IHubContext<NotificationHub> _hubContext;
+        private readonly UserManager<IdentityUser> _userManager;
 
-        public EmployeeController(ApplicationDbContext context, NotificationService notificationService, IHubContext<NotificationHub> hubContext)
+        public EmployeeController(
+            ApplicationDbContext context,
+            NotificationService notificationService,
+            IHubContext<NotificationHub> hubContext,
+            UserManager<IdentityUser> userManager)
         {
             _context = context;
             _notificationService = notificationService;
             _hubContext = hubContext;
+            _userManager = userManager;
         }
 
-        // GET: Employee
+        // =========================
+        // LIST
+        // =========================
         public async Task<IActionResult> Index()
         {
-            var employees = _context.Employees.Include(e => e.Department);
-            return View(await employees.ToListAsync());
+            return View(await _context.Employees.Include(e => e.Department).ToListAsync());
         }
 
-        // GET: Employee/Details/5
-        public async Task<IActionResult> Details(Guid? id)
-        {
-            if (id == null)
-            {
-                return NotFound();
-            }
-
-            var employee = await _context.Employees
-                .FirstOrDefaultAsync(m => m.EmployeeId == id.Value);
-            if (employee == null)
-            {
-                return NotFound();
-            }
-
-            return View(employee);
-        }
-
-        // GET: Employee/Create
+        // =========================
+        // CREATE
+        // =========================
         public IActionResult Create()
         {
             ViewData["DepartmentId"] = new SelectList(_context.Departments, "DepartmentId", "DepartmentName");
+            ViewData["Users"] = new SelectList(_userManager.Users, "Id", "Email");
             return View();
         }
 
-        // POST: Employee/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("EmployeeId,FullName,Email,Phone,NID,Address,Birthdate,Gender,Age,DepartmentId,JobTitle,IsActive")] Employee employee)
+        public async Task<IActionResult> Create(Employee employee, string selectedUserId)
         {
-            if (ModelState.IsValid)
+            if (!ModelState.IsValid)
             {
-                employee.EmployeeId = Guid.NewGuid();
-                _context.Add(employee);
-                await _context.SaveChangesAsync();
-                await _notificationService.CreateNotification($"A new employee has been created: {employee.FullName}", "Create", "Employee");
-                await _hubContext.Clients.All.SendAsync("ReceiveMessage", "System", $"A new employee has been created: {employee.FullName}");
-                return RedirectToAction(nameof(Index));
-            }
-            ViewData["DepartmentId"] = new SelectList(_context.Departments, "DepartmentId", "DepartmentName", employee.DepartmentId);
-            return View(employee);
-        }
-
-        // GET: Employee/Edit/5
-        public async Task<IActionResult> Edit(Guid? id)
-        {
-            if (id == null)
-            {
-                return NotFound();
+                ViewData["DepartmentId"] = new SelectList(_context.Departments, "DepartmentId", "DepartmentName");
+                ViewData["Users"] = new SelectList(_userManager.Users, "Id", "Email");
+                return View(employee);
             }
 
-            var employee = await _context.Employees.FindAsync(id);
-            if (employee == null)
+            var user = await _userManager.FindByIdAsync(selectedUserId);
+            if (user == null)
             {
-                return NotFound();
-            }
-            ViewData["DepartmentId"] = new SelectList(_context.Departments, "DepartmentId", "DepartmentName", employee.DepartmentId);
-            return View(employee);
-        }
-
-        // POST: Employee/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Edit(Guid id, [Bind("EmployeeId,FullName,Email,Phone,NID,Address,Birthdate,Gender,Age,DepartmentId,JobTitle,IsActive")] Employee employee)
-        {
-            if (id != employee.EmployeeId)
-            {
-                return NotFound();
+                ModelState.AddModelError("", "Selected user not found.");
+                return View(employee);
             }
 
-            if (ModelState.IsValid)
-            {
-                try
-                {
-                    _context.Update(employee);
-                    await _context.SaveChangesAsync();
-                    await _notificationService.CreateNotification($"An employee has been updated: {employee.FullName}", "Update", "Employee");
-                    await _hubContext.Clients.All.SendAsync("ReceiveMessage", "System", $"An employee has been updated: {employee.FullName}");
-                    return RedirectToAction(nameof(Index));
-                }
-                catch (DbUpdateConcurrencyException)
-                {
-                    if (!EmployeeExists(employee.EmployeeId))
-                    {
-                        return NotFound();
-                    }
-                    else
-                    {
-                        throw;
-                    }
-                }
-            }
-            ViewData["DepartmentId"] = new SelectList(_context.Departments, "DepartmentId", "DepartmentName", employee.DepartmentId);
-            return View(employee);
-        }
+            employee.EmployeeId = Guid.NewGuid();
+            employee.ApplicationUserId = user.Id;
 
-        // GET: Employee/Delete/5
-        public async Task<IActionResult> Delete(Guid? id)
-        {
-            if (id == null)
-            {
-                return NotFound();
-            }
+            _context.Employees.Add(employee);
+            await _context.SaveChangesAsync();
 
-            var employee = await _context.Employees
-                .FirstOrDefaultAsync(m => m.EmployeeId == id.Value);
-            if (employee == null)
-            {
-                return NotFound();
-            }
+            // ROLE ASSIGNMENT
+            if (employee.JobTitle == "Maintenance Engineer")
+                await _userManager.AddToRoleAsync(user, "MaintenanceEngineer");
+            else
+                await _userManager.AddToRoleAsync(user, "Employee");
 
-            return View(employee);
-        }
+            await _notificationService.CreateNotification(
+                $"Employee created: {employee.FullName}",
+                "Create",
+                "Employee"
+            );
 
-        // POST: Employee/Delete/5
-        [HttpPost, ActionName("Delete")]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> DeleteConfirmed(Guid id)
-        {
-            var employee = await _context.Employees.FindAsync(id);
-            if (employee != null)
-            {
-                // Assuming permanent delete is desired for employees since there is no soft delete logic here
-                _context.Employees.Remove(employee);
-                await _context.SaveChangesAsync();
-                return RedirectToAction(nameof(Index));
-            }
             return RedirectToAction(nameof(Index));
         }
 
-        private bool EmployeeExists(Guid id)
+        // =========================
+        // EMPLOYEE / ENGINEER PROFILE
+        // =========================
+        [Authorize(Roles = "Employee,MaintenanceEngineer")]
+        public async Task<IActionResult> MyProfile()
         {
-            return _context.Employees.Any(e => e.EmployeeId == id);
-        }
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
 
-        [AcceptVerbs("GET", "POST")]
-        public IActionResult IsEmployeeIdUnique(Guid employeeId)
-        {
-            var isUnique = !_context.Employees.Any(e => e.EmployeeId == employeeId);
-            return Json(isUnique);
-        }
+            var employee = await _context.Employees
+                .Include(e => e.Department)
+                .FirstOrDefaultAsync(e => e.ApplicationUserId == userId);
 
-        [AcceptVerbs("GET", "POST")]
-        public IActionResult IsEmailUnique(string email, Guid? employeeId)
-        {
-            if (employeeId.HasValue)
-            {
-                var isUnique = !_context.Employees.Any(e => e.Email == email && e.EmployeeId != employeeId.Value);
-                return Json(isUnique);
-            }
-            else
-            {
-                var isUnique = !_context.Employees.Any(e => e.Email == email);
-                return Json(isUnique);
-            }
-        }
+            if (employee == null)
+                return NotFound();
 
-        [AcceptVerbs("GET", "POST")]
-        public IActionResult IsPhoneUnique(string phone, Guid? employeeId)
-        {
-            if (employeeId.HasValue)
-            {
-                var isUnique = !_context.Employees.Any(e => e.Phone == phone && e.EmployeeId != employeeId.Value);
-                return Json(isUnique);
-            }
-            else
-            {
-                var isUnique = !_context.Employees.Any(e => e.Phone == phone);
-                return Json(isUnique);
-            }
-        }
-
-        [AcceptVerbs("GET", "POST")]
-        public IActionResult IsNidUnique(string nid, Guid? employeeId)
-        {
-            if (employeeId.HasValue)
-            {
-                var isUnique = !_context.Employees.Any(e => e.NID == nid && e.EmployeeId != employeeId.Value);
-                return Json(isUnique);
-            }
-            else
-            {
-                var isUnique = !_context.Employees.Any(e => e.NID == nid);
-                return Json(isUnique);
-            }
+            return View(employee);
         }
     }
 }

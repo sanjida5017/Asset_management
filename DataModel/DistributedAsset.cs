@@ -19,12 +19,14 @@ namespace AssetManagement.DataModel
         public Guid AssetId { get; set; }
         public Asset? Asset { get; set; }
 
-        
+        [Required]
         public DateTime AssignedDate { get; set; }
 
         public DateTime? EndDate { get; set; }
+        [Required]
+        public string Status { get; set; } = "Assigned";
+        public bool IsActive { get; set; } = true;
 
-        
         public string? Notes { get; set; }
     }
 }

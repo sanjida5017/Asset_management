@@ -1,0 +1,36 @@
+﻿@model AssetManagement.Models.Maintenance.MaintenanceRequestVM
+
+@{
+    ViewData["Title"] = "Create Maintenance Request";
+}
+
+<h2>Create Maintenance Request</h2>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label class="form-label">Asset</label>
+        <select asp-for="AssetId"
+                class="form-control"
+                asp-items="ViewBag.AssetId">
+            <option value="">-- Select Asset --</option>
+        </select>
+        <span asp-validation-for="AssetId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Issue Description</label>
+        <textarea asp-for="IssueDescription"
+                  class="form-control"
+                  rows="4"></textarea>
+        <span asp-validation-for="IssueDescription" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Submit</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

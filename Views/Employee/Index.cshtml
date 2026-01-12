@@ -1,13 +1,16 @@
-@model IEnumerable<AssetManagement.DataModel.Employee>
+﻿@model IEnumerable<AssetManagement.DataModel.Employee>
 
 @{
     ViewData["Title"] = "Employees";
 }
 
+<!-- ✅ DataTables CSS -->
+<link rel="stylesheet" href="https://cdn.datatables.net/2.3.6/css/dataTables.dataTables.min.css" />
+
 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
     <h1 class="h2">Employees</h1>
     <div class="btn-toolbar mb-2 mb-md-0">
-        <a asp-action="Create" class="btn btn-sm btn-outline-secondary">
+        <a asp-action="Create" class="btn btn-primary">
             <i class="bi bi-plus-circle"></i>
             Add New Employee
         </a>
@@ -16,17 +19,19 @@
 
 <div class="card">
     <div class="card-body">
-        <table class="table table-striped table-hover align-middle">
-            <thead>
+
+        <!-- ✅ ADD ID + DARK HEADER -->
+        <table id="myTable" class="table table-striped table-hover align-middle">
+            <thead class="table-dark">
                 <tr>
-                    <th>@Html.DisplayNameFor(model => model.FullName)</th>
-                    <th>@Html.DisplayNameFor(model => model.Email)</th>
-                    <th>@Html.DisplayNameFor(model => model.Phone)</th>
-                    <th>@Html.DisplayNameFor(model => model.JobTitle)</th>
-                    <th>@Html.DisplayNameFor(model => model.NID)</th>
-                    <th>@Html.DisplayNameFor(model => model.Age)</th>
-                    <th>@Html.DisplayNameFor(model => model.Department)</th>
-                    <th>@Html.DisplayNameFor(model => model.IsActive)</th>
+                    <th>Full Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Job Title</th>
+                    <th>NID</th>
+                    <th>Age</th>
+                    <th>Department</th>
+                    <th>Active</th>
                     <th style="width:150px;">Actions</th>
                 </tr>
             </thead>
@@ -34,22 +39,51 @@
                 @foreach (var item in Model)
                 {
                     <tr>
-                        <td>@Html.DisplayFor(modelItem => item.FullName)</td>
-                        <td>@Html.DisplayFor(modelItem => item.Email)</td>
-                        <td>@Html.DisplayFor(modelItem => item.Phone)</td>
-                        <td>@Html.DisplayFor(modelItem => item.JobTitle)</td>
-                        <td>@Html.DisplayFor(modelItem => item.NID)</td>
-                        <td>@Html.DisplayFor(modelItem => item.Age)</td>
+                        <td>@item.FullName</td>
+                        <td>@item.Email</td>
+                        <td>@item.Phone</td>
+                        <td>@item.JobTitle</td>
+                        <td>@item.NID</td>
+                        <td>@item.Age</td>
                         <td>@(item.Department != null ? item.Department.DepartmentName : "N/A")</td>
-                        <td>@Html.DisplayFor(modelItem => item.IsActive)</td>
+                        <td>@(item.IsActive ? "Yes" : "No")</td>
                         <td>
-                            <a asp-action="Edit" asp-route-id="@item.EmployeeId" class="btn btn-sm btn-outline-primary me-1"><i class="bi bi-pencil-square"></i></a>
-                            <a asp-action="Details" asp-route-id="@item.EmployeeId" class="btn btn-sm btn-outline-info me-1"><i class="bi bi-eye"></i></a>
-                            <a asp-action="Delete" asp-route-id="@item.EmployeeId" class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></a>
+                            <a asp-action="Edit" asp-route-id="@item.EmployeeId"
+                               class="btn btn-sm btn-outline-primary me-1">
+                                <i class="bi bi-pencil-square"></i>
+                            </a>
+                            <a asp-action="Details" asp-route-id="@item.EmployeeId"
+                               class="btn btn-sm btn-outline-info me-1">
+                                <i class="bi bi-eye"></i>
+                            </a>
+                            <a asp-action="Delete" asp-route-id="@item.EmployeeId"
+                               class="btn btn-sm btn-outline-danger">
+                                <i class="bi bi-trash"></i>
+                            </a>
                         </td>
                     </tr>
                 }
             </tbody>
         </table>
+
     </div>
 </div>
+
+@section Scripts {
+    <!-- ✅ DataTables JS -->
+    <script src="https://cdn.datatables.net/2.3.6/js/dataTables.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            let table = new DataTable('#myTable', {
+                responsive: true,
+                pageLength: 10,
+                lengthMenu: [5, 10, 25, 50],
+                order: [[0, 'asc']], // Full Name
+                columnDefs: [
+                    { orderable: false, targets: 8 } // Actions column
+                ]
+            });
+        });
+    </script>
+}

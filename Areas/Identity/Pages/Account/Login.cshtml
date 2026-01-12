@@ -14,6 +14,7 @@
 
 @* Added asp-route-returnUrl to ensure user is redirected back to where they started after login *@
 <form id="account" method="post" asp-route-returnUrl="@Model.ReturnUrl">
+    @Html.AntiForgeryToken()
     <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
 
     <div class="form-floating mb-3">

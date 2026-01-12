@@ -1,59 +1,81 @@
 @model IEnumerable<AssetManagement.DataModel.QRCode>
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = "QR Codes";
 }
 
-<h1>Index</h1>
+<!-- ? DataTables CSS -->
+<link rel="stylesheet" href="https://cdn.datatables.net/2.3.6/css/dataTables.dataTables.min.css" />
+
+<h1>QR Codes</h1>
 
 <p>
-    <a asp-action="Create">Create New</a>
+    <a asp-action="Create" class="btn btn-primary">
+        <i class="bi bi-plus-circle"></i> Create New
+    </a>
 </p>
-<table class="table">
-    <thead>
+
+<table id="myTable" class="table table-striped table-hover align-middle">
+    <!-- ? DARK HEADER -->
+    <thead class="table-dark">
         <tr>
-            <th>
-                @Html.DisplayNameFor(model => model.Asset)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.QRCodeValue)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.GeneratedAt)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.IsPrinted)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Notes)
-            </th>
-            <th></th>
+            <th>Asset</th>
+            <th>QR Code Value</th>
+            <th>Generated At</th>
+            <th>Printed</th>
+            <th>Notes</th>
+            <th style="width:150px;">Actions</th>
         </tr>
     </thead>
     <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @(item.Asset != null ? $"{item.Asset.Brand} / {item.Asset.Model}" : "")
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.QRCodeValue)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.GeneratedAt)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.IsPrinted)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Notes)
-            </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.QRCodeId">Edit</a> |
-                <a asp-action="Details" asp-route-id="@item.QRCodeId">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.QRCodeId">Delete</a>
-            </td>
-        </tr>
-}
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @(item.Asset != null ? $"{item.Asset.Brand} / {item.Asset.Model}" : "-")
+                </td>
+                <td>@item.QRCodeValue</td>
+                <td>@item.GeneratedAt.ToString("yyyy-MM-dd HH:mm")</td>
+                <td>
+                    <span class="badge @(item.IsPrinted ? "bg-success" : "bg-secondary")">
+                        @(item.IsPrinted ? "Yes" : "No")
+                    </span>
+                </td>
+                <td>@item.Notes</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.QRCodeId"
+                       class="btn btn-sm btn-outline-primary me-1">
+                        <i class="bi bi-pencil-square"></i>
+                    </a>
+                    <a asp-action="Details" asp-route-id="@item.QRCodeId"
+                       class="btn btn-sm btn-outline-info me-1">
+                        <i class="bi bi-eye"></i>
+                    </a>
+                    <a asp-action="Delete" asp-route-id="@item.QRCodeId"
+                       class="btn btn-sm btn-outline-danger">
+                        <i class="bi bi-trash"></i>
+                    </a>
+                </td>
+            </tr>
+        }
     </tbody>
 </table>
+
+@section Scripts {
+    <!-- ? DataTables JS -->
+    <script src="https://cdn.datatables.net/2.3.6/js/dataTables.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            let table = new DataTable('#myTable', {
+                responsive: true,
+                pageLength: 10,
+                lengthMenu: [5, 10, 25, 50],
+                order: [[2, 'desc']], // GeneratedAt
+                columnDefs: [
+                    { orderable: false, targets: 5 } // Actions column
+                ]
+            });
+        });
+    </script>
+}

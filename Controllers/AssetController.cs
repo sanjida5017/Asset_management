@@ -12,7 +12,7 @@ using AssetManagement.Services;
 
 namespace AssetManagement.Controllers
 {
-    [Authorize]
+    [Authorize(Roles = "Admin")]
     public class AssetController : Controller
     {
         private readonly ApplicationDbContext _context;
@@ -217,6 +217,12 @@ namespace AssetManagement.Controllers
             if (asset == null)
                 return NotFound();
 
+            var isAssigned = await _context.DistributedAssets.AnyAsync(da => da.AssetId == id.Value && da.EndDate == null);
+            if (isAssigned || string.Equals(asset.Status, "Assigned", StringComparison.OrdinalIgnoreCase))
+            {
+                ViewData["ErrorMessage"] = "This asset is currently assigned and cannot be deleted.";
+            }
+
             return View(asset);
         }
 
@@ -228,6 +234,17 @@ namespace AssetManagement.Controllers
             var asset = await _context.Assets.FindAsync(id);
             if (asset == null)
                 return NotFound();
+
+            // Check if asset is currently assigned
+            var isAssigned = await _context.DistributedAssets.AnyAsync(da => da.AssetId == id && da.EndDate == null);
+            if (isAssigned || string.Equals(asset.Status, "Assigned", StringComparison.OrdinalIgnoreCase))
+            {
+                // We cannot return a View with error easily here because it's a POST action often called from a modal or direct link
+                // Ideally we should return to Index with an error message.
+                // Or if the Delete View exists (GET request), we should have validated there too.
+                TempData["ErrorMessage"] = "Cannot delete this asset because it is currently assigned.";
+                return RedirectToAction(nameof(Index));
+            }
 
             if (string.Equals(deleteType, "hard", StringComparison.OrdinalIgnoreCase))
             {

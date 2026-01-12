@@ -19,11 +19,18 @@ namespace AssetManagement.Controllers
 
         public IActionResult Index()
         {
-            ViewData["TotalAssets"] = _context.Assets.Count(a => a.IsActive);
-            ViewData["TotalEmployees"] = _context.Employees.Count(e => e.IsActive);
-            ViewData["TotalDepartments"] = _context.Departments.Count(d => d.IsActive);
+            if (User.IsInRole("Admin"))
+                return RedirectToAction("Index", "Dashboard");
+
+            if (User.IsInRole("Employee"))
+                return RedirectToAction("MyRequests", "MaintenanceRequest");
+
+            if (User.IsInRole("MaintenanceEngineer"))
+                return RedirectToAction("MyTasks", "MaintenanceAssignment");
+
             return View();
         }
+
 
         public IActionResult Privacy()
         {

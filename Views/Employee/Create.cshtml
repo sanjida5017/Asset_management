@@ -32,6 +32,14 @@
                     <span asp-validation-for="Email" class="text-danger"></span>
                 </div>
                 <div class="col-md-6">
+                    <label class="form-label">Login Account (Identity User)</label>
+                    <select name="selectedUserId"
+                            class="form-control"
+                            asp-items="ViewBag.Users">
+                        <option value="">-- Select Login User --</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
                     <label asp-for="Phone" class="form-label"></label>
                     <input asp-for="Phone" class="form-control" />
                     <span asp-validation-for="Phone" class="text-danger"></span>

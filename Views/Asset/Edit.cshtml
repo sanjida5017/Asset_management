@@ -20,7 +20,11 @@
                 <option value="">-- Select Category --</option>
             </select>
             <span asp-validation-for="Category" class="text-danger"></span>
-        </div>
+        </div> 
+        <div class="col-md-6">
+            <label asp-for="AssetCode" class="form-label">Asset ID</label>
+            <input asp-for="AssetCode" class="form-control" />
+            <span asp-validation-for="AssetCode" class="text-danger"></span>
 
         <!-- Brand -->
         <div class="col-md-6">

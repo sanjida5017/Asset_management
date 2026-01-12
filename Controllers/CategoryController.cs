@@ -11,8 +11,11 @@ using AssetManagement.Services;
 using Microsoft.AspNetCore.SignalR;
 using AssetManagement.Hubs;
 
+using Microsoft.AspNetCore.Authorization;
+
 namespace AssetManagement.Controllers
 {
+    [Authorize(Roles = "Admin")]
     public class CategoryController : Controller
     {
         private readonly ApplicationDbContext _context;
@@ -160,8 +163,8 @@ namespace AssetManagement.Controllers
 
                 if (hasAssets)
                 {
-                    ModelState.AddModelError(string.Empty, "Cannot delete this category because it has associated assets.");
-                    return View("Delete", category);
+                    TempData["ErrorMessage"] = "Cannot delete this category because it has associated assets.";
+                    return RedirectToAction(nameof(Delete), new { id = category.CategoryId });
                 }
 
                 _context.Categories.Remove(category);

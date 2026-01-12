@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
@@ -11,178 +10,249 @@ using AssetManagement.Services;
 using Microsoft.AspNetCore.SignalR;
 using AssetManagement.Hubs;
 
+using Microsoft.AspNetCore.Authorization;
+
 namespace AssetManagement.Controllers
 {
+    [Authorize(Roles = "Admin")]
     public class DistributedAssetController : Controller
     {
         private readonly ApplicationDbContext _context;
         private readonly NotificationService _notificationService;
         private readonly IHubContext<NotificationHub> _hubContext;
 
-        public DistributedAssetController(ApplicationDbContext context, NotificationService notificationService, IHubContext<NotificationHub> hubContext)
+        public DistributedAssetController(
+            ApplicationDbContext context,
+            NotificationService notificationService,
+            IHubContext<NotificationHub> hubContext)
         {
             _context = context;
             _notificationService = notificationService;
             _hubContext = hubContext;
         }
 
-        // GET: DistributedAsset
+        // ========================= INDEX =========================
         public async Task<IActionResult> Index()
         {
-            var applicationDbContext = _context.DistributedAssets.Include(d => d.Asset).Include(d => d.Category).Include(d => d.Employee);
-            return View(await applicationDbContext.ToListAsync());
+            var data = await _context.DistributedAssets
+                .Include(d => d.Employee)
+                .Include(d => d.Category)
+                .Include(d => d.Asset)
+                .ToListAsync();
+
+            return View(data);
         }
 
-        // GET: DistributedAsset/Details/5
+        // ========================= DETAILS (FIXES 404) =========================
         public async Task<IActionResult> Details(Guid? id)
         {
             if (id == null)
-            {
                 return NotFound();
-            }
 
             var distributedAsset = await _context.DistributedAssets
-                .Include(d => d.Asset)
-                .Include(d => d.Category)
                 .Include(d => d.Employee)
-                .FirstOrDefaultAsync(m => m.DistributedAssetId == id);
+                .Include(d => d.Category)
+                .Include(d => d.Asset)
+                .FirstOrDefaultAsync(d => d.DistributedAssetId == id);
+
             if (distributedAsset == null)
-            {
                 return NotFound();
-            }
 
             return View(distributedAsset);
         }
 
-        // GET: DistributedAsset/Create
+        // ========================= CREATE (GET) =========================
         public IActionResult Create()
         {
-            ViewData["AssetId"] = new SelectList(_context.Assets, "AssetId", "Brand");
-            ViewData["CategoryId"] = new SelectList(_context.Categories, "CategoryId", "CategoryName");
-            ViewData["EmployeeId"] = new SelectList(_context.Employees, "EmployeeId", "FullName");
-            return View();
+            LoadDropdowns();
+            return View(new DistributedAsset
+            {
+                AssignedDate = DateTime.Today
+            });
         }
 
-        // POST: DistributedAsset/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
+        // ========================= CREATE (POST) =========================
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("DistributedAssetId,EmployeeId,CategoryId,AssetId,AssignedDate,EndDate,Notes")] DistributedAsset distributedAsset)
+        public async Task<IActionResult> Create(DistributedAsset distributedAsset)
         {
-            if (ModelState.IsValid)
+            if (!ModelState.IsValid)
             {
-                distributedAsset.DistributedAssetId = Guid.NewGuid();
-                _context.Add(distributedAsset);
-                await _context.SaveChangesAsync();
-                await _notificationService.CreateNotification($"A new asset has been distributed", "Create", "DistributedAsset");
-                await _hubContext.Clients.All.SendAsync("ReceiveMessage", "System", $"A new asset has been distributed");
-                return RedirectToAction(nameof(Index));
+                LoadDropdowns();
+                return View(distributedAsset);
             }
-            ViewData["AssetId"] = new SelectList(_context.Assets, "AssetId", "Brand", distributedAsset.AssetId);
-            ViewData["CategoryId"] = new SelectList(_context.Categories, "CategoryId", "CategoryName", distributedAsset.CategoryId);
-            ViewData["EmployeeId"] = new SelectList(_context.Employees, "EmployeeId", "FullName", distributedAsset.EmployeeId);
-            return View(distributedAsset);
+
+            // Prevent duplicate assignment
+            bool alreadyAssigned = await _context.DistributedAssets
+                .AnyAsync(d => d.AssetId == distributedAsset.AssetId && d.IsActive);
+
+            if (alreadyAssigned)
+            {
+                ModelState.AddModelError("", "This asset is already assigned.");
+                LoadDropdowns();
+                return View(distributedAsset);
+            }
+
+            distributedAsset.DistributedAssetId = Guid.NewGuid();
+            distributedAsset.Status = "Assigned";
+            distributedAsset.IsActive = true;
+
+            var asset = await _context.Assets.FindAsync(distributedAsset.AssetId);
+            if (asset != null)
+                asset.Status = "Assigned";
+
+            _context.DistributedAssets.Add(distributedAsset);
+            await _context.SaveChangesAsync();
+
+            await _notificationService.CreateNotification(
+                "A new asset has been assigned",
+                "Create",
+                "DistributedAsset");
+
+            await _hubContext.Clients.All.SendAsync(
+                "ReceiveMessage",
+                "System",
+                "A new asset has been assigned");
+
+            return RedirectToAction(nameof(Index));
         }
 
-        // GET: DistributedAsset/Edit/5
+        // ========================= EDIT (GET) =========================
         public async Task<IActionResult> Edit(Guid? id)
         {
             if (id == null)
-            {
                 return NotFound();
-            }
 
             var distributedAsset = await _context.DistributedAssets.FindAsync(id);
             if (distributedAsset == null)
-            {
                 return NotFound();
-            }
-            ViewData["AssetId"] = new SelectList(_context.Assets, "AssetId", "Brand", distributedAsset.AssetId);
-            ViewData["CategoryId"] = new SelectList(_context.Categories, "CategoryId", "CategoryName", distributedAsset.CategoryId);
-            ViewData["EmployeeId"] = new SelectList(_context.Employees, "EmployeeId", "FullName", distributedAsset.EmployeeId);
+
+            LoadDropdowns(distributedAsset);
             return View(distributedAsset);
         }
 
-        // POST: DistributedAsset/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
+        // ========================= EDIT (POST) =========================
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Edit(Guid id, [Bind("DistributedAssetId,EmployeeId,CategoryId,AssetId,AssignedDate,EndDate,Notes")] DistributedAsset distributedAsset)
+        public async Task<IActionResult> Edit(Guid id, DistributedAsset model)
         {
-            if (id != distributedAsset.DistributedAssetId)
-            {
+            if (id != model.DistributedAssetId)
                 return NotFound();
+
+            if (!ModelState.IsValid)
+            {
+                LoadDropdowns(model);
+                return View(model);
             }
 
-            if (ModelState.IsValid)
+            var existing = await _context.DistributedAssets
+                .Include(d => d.Asset)
+                .FirstOrDefaultAsync(d => d.DistributedAssetId == id);
+
+            if (existing == null)
+                return NotFound();
+
+            // HANDOVER LOGIC
+            if (existing.EmployeeId != model.EmployeeId)
             {
-                try
+                existing.EndDate = DateTime.Today;
+                existing.Status = "Transferred";
+                existing.IsActive = false;
+
+                var newAssignment = new DistributedAsset
                 {
-                    _context.Update(distributedAsset);
-                    await _context.SaveChangesAsync();
-                    await _notificationService.CreateNotification($"A distributed asset has been updated", "Update", "DistributedAsset");
-                    await _hubContext.Clients.All.SendAsync("ReceiveMessage", "System", $"A distributed asset has been updated");
-                    return RedirectToAction(nameof(Index));
-                }
-                catch (DbUpdateConcurrencyException)
-                {
-                    if (!DistributedAssetExists(distributedAsset.DistributedAssetId))
-                    {
-                        return NotFound();
-                    }
-                    else
-                    {
-                        throw;
-                    }
-                }
+                    DistributedAssetId = Guid.NewGuid(),
+                    AssetId = existing.AssetId,
+                    CategoryId = model.CategoryId,
+                    EmployeeId = model.EmployeeId,
+                    AssignedDate = DateTime.Today,
+                    Status = "Assigned",
+                    IsActive = true,
+                    Notes = "Transferred from previous employee"
+                };
+
+                _context.DistributedAssets.Add(newAssignment);
             }
-            ViewData["AssetId"] = new SelectList(_context.Assets, "AssetId", "Brand", distributedAsset.AssetId);
-            ViewData["CategoryId"] = new SelectList(_context.Categories, "CategoryId", "CategoryName", distributedAsset.CategoryId);
-            ViewData["EmployeeId"] = new SelectList(_context.Employees, "EmployeeId", "FullName", distributedAsset.EmployeeId);
-            return View(distributedAsset);
+            else
+            {
+                existing.Notes = model.Notes;
+            }
+
+            await _context.SaveChangesAsync();
+
+            await _notificationService.CreateNotification(
+                "A distributed asset has been updated",
+                "Update",
+                "DistributedAsset");
+
+            await _hubContext.Clients.All.SendAsync(
+                "ReceiveMessage",
+                "System",
+                "A distributed asset has been updated");
+
+            return RedirectToAction(nameof(Index));
         }
 
-        // GET: DistributedAsset/Delete/5
+        // ========================= DELETE (RETURN ASSET) =========================
         public async Task<IActionResult> Delete(Guid? id)
         {
             if (id == null)
-            {
                 return NotFound();
-            }
 
             var distributedAsset = await _context.DistributedAssets
-                .Include(d => d.Asset)
-                .Include(d => d.Category)
                 .Include(d => d.Employee)
-                .FirstOrDefaultAsync(m => m.DistributedAssetId == id);
+                .Include(d => d.Category)
+                .Include(d => d.Asset)
+                .FirstOrDefaultAsync(d => d.DistributedAssetId == id);
+
             if (distributedAsset == null)
-            {
                 return NotFound();
-            }
 
             return View(distributedAsset);
         }
 
-        // POST: DistributedAsset/Delete/5
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(Guid id)
         {
-            var distributedAsset = await _context.DistributedAssets.FindAsync(id);
-            if (distributedAsset != null)
-            {
-                _context.DistributedAssets.Remove(distributedAsset);
-                await _context.SaveChangesAsync();
+            var distributedAsset = await _context.DistributedAssets
+                .Include(d => d.Asset)
+                .FirstOrDefaultAsync(d => d.DistributedAssetId == id);
+
+            if (distributedAsset == null)
                 return RedirectToAction(nameof(Index));
-            }
+
+            distributedAsset.EndDate = DateTime.Today;
+            distributedAsset.Status = "Returned";
+            distributedAsset.IsActive = false;
+
+            if (distributedAsset.Asset != null)
+                distributedAsset.Asset.Status = "Available";
+
+            await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
         }
 
-        private bool DistributedAssetExists(Guid id)
+        // ========================= HELPERS =========================
+        private void LoadDropdowns(DistributedAsset? model = null)
         {
-            return _context.DistributedAssets.Any(e => e.DistributedAssetId == id);
+            ViewData["EmployeeId"] = new SelectList(
+                _context.Employees.Where(e => e.IsActive),
+                "EmployeeId",
+                "FullName",
+                model?.EmployeeId);
+
+            ViewData["CategoryId"] = new SelectList(
+                _context.Categories.Where(c => c.IsActive),
+                "CategoryId",
+                "CategoryName",
+                model?.CategoryId);
+
+            ViewData["AssetId"] = new SelectList(
+                _context.Assets.Where(a => a.IsActive),
+                "AssetId",
+                "Brand",
+                model?.AssetId);
         }
     }
 }

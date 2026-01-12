@@ -14,7 +14,7 @@ using AssetManagement.Hubs;
 
 namespace AssetManagement.Controllers
 {
-    [Authorize]
+    [Authorize(Roles = "Admin")]
     public class DepartmentController : Controller
     {
         private readonly ApplicationDbContext _context;

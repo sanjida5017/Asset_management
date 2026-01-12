@@ -1,56 +1,66 @@
 @model AssetManagement.DataModel.DistributedAsset
 
 @{
-    ViewData["Title"] = "Create";
+    ViewData["Title"] = "Assign New Asset";
 }
 
-<h1>Create</h1>
-
-<h4>DistributedAsset</h4>
+<h2>Assign New Asset</h2>
 <hr />
-<div class="row">
-    <div class="col-md-4">
-        <form asp-action="Create">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <div class="form-group">
-                <label asp-for="EmployeeId" class="control-label"></label>
-                <select asp-for="EmployeeId" class ="form-control" asp-items="ViewBag.EmployeeId"></select>
-            </div>
-            <div class="form-group">
-                <label asp-for="CategoryId" class="control-label"></label>
-                <select asp-for="CategoryId" class ="form-control" asp-items="ViewBag.CategoryId"></select>
-            </div>
-            <div class="form-group">
-                <label asp-for="AssetId" class="control-label"></label>
-                <select asp-for="AssetId" class ="form-control" asp-items="ViewBag.AssetId"></select>
-            </div>
-            <div class="form-group">
-                <label asp-for="AssignedDate" class="control-label"></label>
-                <input asp-for="AssignedDate" class="form-control" />
-                <span asp-validation-for="AssignedDate" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="EndDate" class="control-label"></label>
-                <input asp-for="EndDate" class="form-control" />
-                <span asp-validation-for="EndDate" class="text-danger"></span>
-            </div>
-            <div class="form-group">
-                <label asp-for="Notes" class="control-label"></label>
-                <input asp-for="Notes" class="form-control" />
-                <span asp-validation-for="Notes" class="text-danger"></span>
-            </div>
 
-            <div class="form-group">
-                <input type="submit" value="Create" class="btn btn-primary" />
-            </div>
-        </form>
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="row g-3">
+
+        <div class="col-md-6">
+            <label class="form-label">Employee</label>
+            <select asp-for="EmployeeId"
+                    class="form-select"
+                    asp-items="ViewBag.EmployeeId">
+                <option value="">Select employee</option>
+            </select>
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Category</label>
+            <select asp-for="CategoryId"
+                    class="form-select"
+                    asp-items="ViewBag.CategoryId">
+                <option value="">Select category</option>
+            </select>
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Asset</label>
+            <select asp-for="AssetId"
+                    class="form-select"
+                    asp-items="ViewBag.AssetId">
+                <option value="">Select asset</option>
+            </select>
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Assigned Date</label>
+            <input asp-for="AssignedDate" type="date" class="form-control" />
+        </div>
+
+        
+
+        <div class="col-md-12">
+            <label class="form-label">Notes</label>
+            <textarea asp-for="Notes" class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="col-md-12 d-flex justify-content-end mt-3">
+            <button type="submit" class="btn btn-primary">Assign</button>
+            <a asp-action="Index" class="btn btn-secondary ms-2">Back</a>
+        </div>
+
     </div>
-</div>
-
-<div>
-    <a asp-action="Index">Back to List</a>
-</div>
+</form>
 
 @section Scripts {
-    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
 }

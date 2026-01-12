@@ -1,0 +1,44 @@
+@model IEnumerable<AssetManagement.DataModel.MaintenanceAssignment>
+
+@{
+    ViewData["Title"] = "My Maintenance Tasks";
+}
+
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">My Maintenance Tasks</h1>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                Asset
+            </th>
+            <th>
+                Issue Description
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.AssignedDate)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @(item.MaintenanceRequest?.Asset?.Brand ?? "N/A")
+            </td>
+            <td>
+                @(item.MaintenanceRequest?.IssueDescription ?? "N/A")
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.AssignedDate)
+            </td>
+            <td>
+                <a asp-action="Details" asp-controller="MaintenanceRequest" asp-route-id="@item.MaintenanceRequestId">Details</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

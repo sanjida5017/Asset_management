@@ -1,0 +1,36 @@
+﻿@model AssetManagement.Models.Maintenance.MaintenanceReportVM
+
+@{
+    ViewData["Title"] = "Submit Maintenance Report";
+}
+
+<h2>Maintenance Report</h2>
+
+<form asp-action="Create" method="post">
+
+    <input type="hidden" asp-for="MaintenanceRequestId" />
+
+    <div class="mb-3">
+        <label class="form-label">Work Done</label>
+        <textarea asp-for="WorkDone"
+                  class="form-control"
+                  rows="5"></textarea>
+        <span asp-validation-for="WorkDone" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+        Submit Report
+    </button>
+
+    <a asp-controller="MaintenanceRequest"
+       asp-action="Index"
+       class="btn btn-secondary">
+        Back
+    </a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

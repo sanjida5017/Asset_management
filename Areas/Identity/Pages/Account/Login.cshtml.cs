@@ -13,7 +13,10 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.UI.Services;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using AssetManagement.Data;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
+using System.Security.Claims;
 
 namespace AssetManagement.Areas.Identity.Pages.Account
 {
@@ -21,11 +24,15 @@ namespace AssetManagement.Areas.Identity.Pages.Account
     {
         private readonly SignInManager<IdentityUser> _signInManager;
         private readonly ILogger<LoginModel> _logger;
+        private readonly UserManager<IdentityUser> _userManager;
+        private readonly ApplicationDbContext _context;
 
-        public LoginModel(SignInManager<IdentityUser> signInManager, ILogger<LoginModel> logger)
+        public LoginModel(SignInManager<IdentityUser> signInManager, ILogger<LoginModel> logger, UserManager<IdentityUser> userManager, ApplicationDbContext context)
         {
             _signInManager = signInManager;
             _logger = logger;
+            _userManager = userManager;
+            _context = context;
         }
 
         [BindProperty]
@@ -82,8 +89,30 @@ namespace AssetManagement.Areas.Identity.Pages.Account
 
                 if (result.Succeeded)
                 {
+                    var user = await _userManager.FindByEmailAsync(Input.Email);
+                    if (user != null)
+                    {
+                        var employee = await _context.Employees.FirstOrDefaultAsync(e => e.ApplicationUserId == user.Id);
+                        if (employee != null)
+                        {
+                            var claims = await _userManager.GetClaimsAsync(user);
+                            var employeeIdClaim = claims.FirstOrDefault(c => c.Type == "EmployeeId");
+
+                            if (employeeIdClaim == null)
+                            {
+                                await _userManager.AddClaimAsync(user, new Claim("EmployeeId", employee.EmployeeId.ToString()));
+                            }
+                            else if (employeeIdClaim.Value != employee.EmployeeId.ToString())
+                            {
+                                await _userManager.ReplaceClaimAsync(user, employeeIdClaim, new Claim("EmployeeId", employee.EmployeeId.ToString()));
+                            }
+
+                            // Re-signin to apply the new claim to the cookie
+                            await _signInManager.SignInAsync(user, isPersistent: Input.RememberMe);
+                        }
+                    }
+
                     _logger.LogInformation("User logged in.");
-                    // REDIRECT to the return URL on success
                     return LocalRedirect(returnUrl);
                 }
                 if (result.RequiresTwoFactor)

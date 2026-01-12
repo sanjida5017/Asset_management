@@ -1,4 +1,6 @@
-﻿@using Microsoft.AspNetCore.Identity
+﻿@using System.Security.Claims
+@using Microsoft.AspNetCore.Identity
+
 @inject SignInManager<IdentityUser> SignInManager
 @inject UserManager<IdentityUser> UserManager
 
@@ -9,127 +11,235 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>@ViewData["Title"] - AssetManagement</title>
 
-    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" asp-append-version="true" />
-
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
-
-    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/css/custom.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/custom.css" />
 </head>
 <body>
+
     <header class="navbar navbar-dark sticky-top bg-dark flex-md-nowrap p-0 shadow">
-        <a class="navbar-brand col-md-3 col-lg-2 me-0 px-3" href="#">AssetManagement</a>
-        <button class="navbar-toggler position-absolute d-md-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <a class="navbar-brand col-md-3 col-lg-2 me-0 px-3" href="#">
+            AssetManagement
+        </a>
+
+        <button class="navbar-toggler position-absolute d-md-none collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#sidebarMenu">
             <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="navbar-nav ms-auto">
+
+        <div class="navbar-nav ms-auto d-flex flex-row align-items-center">
+
+            <!-- USER INFO -->
+            @if (User.Identity?.IsAuthenticated == true)
+            {
+                var roles = User.Claims
+                .Where(c => c.Type == ClaimTypes.Role)
+                .Select(c => c.Value)
+                .ToList();
+
+                <span class="text-white me-3 small">
+                    @User.Identity.Name
+                    @if (roles.Any())
+                    {
+                        <text> (@string.Join(", ", roles))</text>
+                    }
+                </span>
+            }
+
+            <!-- 🔔 NOTIFICATION BELL -->
+            <a class="nav-link position-relative me-3"
+               asp-controller="Notification"
+               asp-action="Index">
+                <i class="bi bi-bell fs-5 text-white"></i>
+                <span id="notificationCount"
+                      class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                      style="display:none;">
+                    0
+                </span>
+            </a>
+
+            <!-- LOGIN / LOGOUT -->
             <div class="nav-item text-nowrap">
-                @if (User.Identity?.IsAuthenticated ?? false)
+                @if (User.Identity?.IsAuthenticated == true)
                 {
-                    <form asp-area="Identity" asp-page="/Account/Logout" method="post" class="d-inline">
-                        <button type="submit" class="nav-link px-3 bg-dark border-0">Logout</button>
+                    <form asp-area="Identity"
+                          asp-page="/Account/Logout"
+                          method="post"
+                          class="d-inline">
+                        <button type="submit"
+                                class="nav-link px-3 bg-dark border-0 text-white">
+                            Logout
+                        </button>
                     </form>
                 }
                 else
                 {
-                    <a class="nav-link px-3" asp-area="Identity" asp-page="/Account/Login">Login</a>
+                    <a class="nav-link px-3 text-white"
+                       asp-area="Identity"
+                       asp-page="/Account/Login">
+                        Login
+                    </a>
                 }
             </div>
+
         </div>
     </header>
 
     <div class="container-fluid">
         <div class="row">
+
+            <!-- SIDEBAR -->
             <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-md-block bg-light sidebar collapse">
                 <div class="position-sticky pt-3">
                     <ul class="nav flex-column">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" asp-controller="Home" asp-action="Index">
-                                <i class="bi bi-house-door"></i>
-                                Dashboard
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Asset" asp-action="Index">
-                                <i class="bi bi-box-seam"></i>
-                                Assets
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Employee" asp-action="Index">
-                                <i class="bi bi-people"></i>
-                                Employees
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Department" asp-action="Index">
-                                <i class="bi bi-building"></i>
-                                Departments
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Category" asp-action="Index">
-                                <i class="bi bi-tags"></i>
-                                Categories
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="DistributedAsset" asp-action="Index">
-                                <i class="bi bi-arrow-down-up"></i>
-                                Distributed Assets
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Notification" asp-action="Index">
-                                <i class="bi bi-bell"></i>
-                                Notifications
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="QRCode" asp-action="Index">
-                                <i class="bi bi-qr-code"></i>
-                                QR Codes
-                            </a>
-                        </li>
-                    </ul>
 
+                        <!-- DASHBOARD (ALL ROLES) -->
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Index">
+                                <i class="bi bi-house-door"></i> Dashboard
+                            </a>
+                        </li>
+
+                        <!-- ADMIN -->
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Asset" asp-action="Index">
+                                    <i class="bi bi-box-seam"></i> Assets
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Employee" asp-action="Index">
+                                    <i class="bi bi-people"></i> Employees
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Department" asp-action="Index">
+                                    <i class="bi bi-building"></i> Departments
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Category" asp-action="Index">
+                                    <i class="bi bi-tags"></i> Categories
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="DistributedAsset" asp-action="Index">
+                                    <i class="bi bi-arrow-down-up"></i> Distributed Assets
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="MaintenanceRequest" asp-action="Index">
+                                    <i class="bi bi-tools"></i> All Maintenance Requests
+                                </a>
+                            </li>
+                             <li class="nav-item">
+                                <a class="nav-link" asp-controller="MaintenanceRequest" asp-action="Index">
+                                    <i class="bi bi-person-check"></i> Assign Maintenance Engineers
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Report" asp-action="AssetDistribution">
+                                    <i class="bi bi-graph-up"></i> Reports
+                                </a>
+                            </li>
+                             <li class="nav-item">
+                                <a class="nav-link" asp-controller="QRCode" asp-action="Index">
+                                    <i class="bi bi-qr-code"></i> QR Codes
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Notification" asp-action="Index">
+                                    <i class="bi bi-bell"></i> Notifications
+                                </a>
+                            </li>
+                        }
+
+                        <!-- EMPLOYEE -->
+                        @if (User.IsInRole("Employee"))
+                        {
+                             <li class="nav-item">
+                                <a class="nav-link" asp-controller="Employee" asp-action="MyProfile">
+                                    <i class="bi bi-person"></i> View Own Profile
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="MaintenanceRequest" asp-action="Create">
+                                    <i class="bi bi-plus-circle"></i> Create Maintenance Request
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="MaintenanceRequest" asp-action="MyRequests">
+                                    <i class="bi bi-list-check"></i> View Own Maintenance Requests
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Notification" asp-action="Index">
+                                    <i class="bi bi-bell"></i> Notifications
+                                </a>
+                            </li>
+                        }
+
+                        <!-- MAINTENANCE ENGINEER -->
+                        @if (User.IsInRole("MaintenanceEngineer"))
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="MaintenanceAssignment" asp-action="MyTasks">
+                                    <i class="bi bi-wrench"></i> View Assigned Maintenance Tasks
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="MaintenanceReport" asp-action="Create">
+                                    <i class="bi bi-file-earmark-text"></i> Submit Maintenance Report
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Notification" asp-action="Index">
+                                    <i class="bi bi-bell"></i> Notifications
+                                </a>
+                            </li>
+                        }
+
+                    </ul>
                 </div>
             </nav>
 
+            <!-- MAIN -->
             <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
-                @if (TempData["Success"] != null)
-                {
-                    <div class="alert alert-success alert-dismissible fade show mt-3" role="alert">
-                        @TempData["Success"]
-                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-                    </div>
-                }
-                @if (TempData["Error"] != null)
-                {
-                    <div class="alert alert-danger alert-dismissible fade show mt-3" role="alert">
-                        @TempData["Error"]
-                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-                    </div>
-                }
-
                 @RenderBody()
 
                 <footer class="pt-3 mt-4 text-muted border-top footer-custom">
                     &copy; @DateTime.Now.Year - AssetManagement
                 </footer>
             </main>
+
         </div>
     </div>
 
-    <script src="~/lib/jquery/dist/jquery.min.js" asp-append-version="true"></script>
-    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js" asp-append-version="true"></script>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 
-    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js" asp-append-version="true"></script>
-    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js" asp-append-version="true"></script>
-    <script src="~/lib/signalr/dist/browser/signalr.js"></script>
-    <script src="~/js/site.js" asp-append-version="true"></script>
-    @* Ensure signalr-client.js is loaded AFTER signalr.js *@
-    <script src="~/js/signalr-client.js"></script>
+    <script>
+        async function loadNotificationCount() {
+            try {
+                const res = await fetch('/Notification/GetUnreadCount');
+                const count = await res.json();
+
+                const badge = document.getElementById('notificationCount');
+                if (!badge) return;
+
+                badge.style.display = count > 0 ? 'inline-block' : 'none';
+                badge.textContent = count;
+            } catch {
+                console.error('Notification count failed');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', loadNotificationCount);
+    </script>
 
     @RenderSection("Scripts", required: false)
 </body>

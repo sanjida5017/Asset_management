@@ -1,0 +1,103 @@
+﻿@model IEnumerable<AssetManagement.DataModel.MaintenanceRequest>
+
+@{
+    ViewData["Title"] = "Maintenance Requests";
+}
+
+<h1>Maintenance Requests</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">
+        <i class="bi bi-plus-circle"></i>
+        New Maintenance Request
+    </a>
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Asset</th>
+            <th>Requested By</th>
+            <th>Issue</th>
+            <th>Status</th>
+            <th>Created</th>
+            <th style="width: 220px;">Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @if (!Model.Any())
+        {
+            <tr>
+                <td colspan="6" class="text-center text-muted">
+                    No maintenance requests found
+                </td>
+            </tr>
+        }
+        else
+        {
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        @item.Asset?.Brand
+                    </td>
+
+                    <td>
+                        @item.RequestedByEmployee?.FullName
+                    </td>
+
+                    <td>
+                        @item.IssueDescription
+                    </td>
+
+                    <td>
+                        <span class="badge
+                                    @(item.Status == "Open" ? "bg-warning" :
+                                                            item.Status == "Assigned" ? "bg-info" :
+                                                            item.Status == "Completed" ? "bg-success" :
+                                                            "bg-secondary")">
+                    @item.Status
+                </span>
+            </td>
+
+                    <td>
+                        @item.CreatedAt.ToString("dd MMM yyyy")
+                    </td>
+
+                    <td>
+                        <!-- ADMIN: Assign Engineer -->
+                @if (item.Status == "Open")
+                        {
+                            <a asp-controller="MaintenanceAssignment"
+                               asp-action="Assign"
+                               asp-route-requestId="@item.MaintenanceRequestId"
+                               class="btn btn-sm btn-outline-primary me-1">
+                                Assign Engineer
+                            </a>
+                        }
+
+                        <!-- ENGINEER: Submit Report -->
+                        @if (item.Status == "Assigned")
+                        {
+                            <a asp-controller="MaintenanceReport"
+                               asp-action="Create"
+                               asp-route-requestId="@item.MaintenanceRequestId"
+                               class="btn btn-sm btn-outline-success">
+                                Submit Report
+                            </a>
+                        }
+
+                        <!-- COMPLETED -->
+                        @if (item.Status == "Completed")
+                        {
+                            <span class="text-success fw-bold">
+                                ✔ Done
+                            </span>
+                        }
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>

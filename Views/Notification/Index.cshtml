@@ -6,6 +6,16 @@
 
 <h1>Notifications</h1>
 
+@if (Model.Any(n => !n.IsRead))
+{
+    <form asp-action="MarkAllAsRead" method="post" class="mb-3">
+        @Html.AntiForgeryToken()
+        <button type="submit" class="btn btn-outline-primary">
+            Mark All as Read
+        </button>
+    </form>
+}
+
 <div class="list-group">
     @foreach (var item in Model.OrderByDescending(n => n.CreatedAt))
     {
@@ -20,12 +30,19 @@
                 </h5>
                 <small>@item.CreatedAt.ToString("MMM dd, yyyy • hh:mm tt")</small>
             </div>
+
             <p class="mb-1">@item.Message</p>
+
             <div class="d-flex justify-content-end">
                 @if (!item.IsRead)
                 {
-                    <form asp-action="MarkAsRead" asp-route-id="@item.NotificationId" method="post">
-                        <button type="submit" class="btn btn-sm btn-outline-primary">Mark as Read</button>
+                    <form asp-action="MarkAsRead"
+                          asp-route-id="@item.NotificationId"
+                          method="post">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn btn-sm btn-outline-primary">
+                            Mark as Read
+                        </button>
                     </form>
                 }
             </div>

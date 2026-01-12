@@ -3,32 +3,156 @@
   "WorkspaceRootPath": "F:\\AssetManagement\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\qrcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\qrcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\maintenancerequest\\myrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\maintenancerequest\\myrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\maintenancerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\maintenancerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\models\\maintenance\\maintenancerequestvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:models\\maintenance\\maintenancerequestvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\maintenancerequest\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\maintenancerequest\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\maintenanceassignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\maintenanceassignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\roletestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\roletestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\distributedasset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\distributedasset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\maintenancereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\maintenancereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\maintenancereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\maintenancereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\maintenancerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\maintenancerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\distributedasset\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\distributedasset\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\distributedasset\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\distributedasset\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\distributedasset\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\distributedasset\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\distributedasset\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\distributedasset\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\distributedasset\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\distributedasset\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\maintenanceassignment\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\maintenanceassignment\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\maintenanceassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\maintenanceassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\models\\maintenance\\maintenancereportvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:models\\maintenance\\maintenancereportvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\models\\maintenance\\maintenanceassignmentvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:models\\maintenance\\maintenanceassignmentvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\asset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\asset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\asset\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\asset\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\asset\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\asset\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\asset\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\asset\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\maintenancerequest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\maintenancerequest\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\distributedassetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\distributedassetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,32 +163,84 @@
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\assetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\data\\migrations\\20260109091057_fixmaintenanceassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:data\\migrations\\20260109091057_fixmaintenanceassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\maintenancereport\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\maintenancereport\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\AssetManagement\\Data\\Migrations\\20260108173533_FixMaintenanceRequestEmployeeLink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Data\\Migrations\\20260108173533_FixMaintenanceRequestEmployeeLink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\qrcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\qrcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\report\\assetdistribution.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\report\\assetdistribution.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\models\\report\\assetdistributionreportvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:models\\report\\assetdistributionreportvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\qrcode\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\qrcode\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\data\\migrations\\20260108153523_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:data\\migrations\\20260108153523_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\notification\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\notification\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\data\\migrations\\20260105153142_updatedistributedassetlifecycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:data\\migrations\\20260105153142_updatedistributedassetlifecycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\distributedasset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\distributedasset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\datamodel\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:datamodel\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\wwwroot\\css\\custom.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
@@ -83,56 +259,20 @@
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\wwwroot\\lib\\signalr\\dist\\browser\\signalr.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:wwwroot\\lib\\signalr\\dist\\browser\\signalr.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\asset\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\asset\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\asset\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\asset\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\asset\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\asset\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\asset\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\asset\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:hubs\\notificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -149,10 +289,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\data\\migrations\\20251129061609_v2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -193,6 +329,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\data\\migrations\\20251115061817_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:data\\migrations\\20251115061817_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\data\\migrations\\20260108174829_addengineertomaintenancereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:data\\migrations\\20260108174829_addengineertomaintenancereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|f:\\assetmanagement\\data\\migrations\\20260109084455_addmaintenanceassignmentandreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62072CE9-7AAC-4BF3-8C7F-9DBD9E1760CF}|AssetManagement.csproj|solutionrelative:data\\migrations\\20260109084455_addmaintenanceassignmentandreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -202,20 +346,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 39,
               "Title": "AssetController.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Controllers\\AssetController.cs",
               "RelativeDocumentMoniker": "Controllers\\AssetController.cs",
               "ToolTip": "F:\\AssetManagement\\Controllers\\AssetController.cs",
               "RelativeToolTip": "Controllers\\AssetController.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAYwK4AAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAK4AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-22T15:21:22.525Z",
               "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyRequests.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\MaintenanceRequest\\MyRequests.cshtml",
+              "RelativeDocumentMoniker": "Views\\MaintenanceRequest\\MyRequests.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\MaintenanceRequest\\MyRequests.cshtml",
+              "RelativeToolTip": "Views\\MaintenanceRequest\\MyRequests.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T15:13:16.716Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
@@ -223,143 +380,142 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
-              "ToolTip": "F:\\AssetManagement\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAhwGMAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-23T06:12:47.034Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Employee.cs",
-              "RelativeDocumentMoniker": "DataModel\\Employee.cs",
-              "ToolTip": "F:\\AssetManagement\\DataModel\\Employee.cs",
-              "RelativeToolTip": "DataModel\\Employee.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAowBQAAABVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T14:50:31.219Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Department.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Department.cs",
-              "RelativeDocumentMoniker": "DataModel\\Department.cs",
-              "ToolTip": "F:\\AssetManagement\\DataModel\\Department.cs",
-              "RelativeToolTip": "DataModel\\Department.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T14:49:50.918Z",
+              "WhenOpened": "2025-12-23T05:57:37.809Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Category.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Category.cs",
-              "RelativeDocumentMoniker": "DataModel\\Category.cs",
-              "ToolTip": "F:\\AssetManagement\\DataModel\\Category.cs",
-              "RelativeToolTip": "DataModel\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T14:44:33.386Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Asset.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Asset.cs",
-              "RelativeDocumentMoniker": "DataModel\\Asset.cs",
-              "ToolTip": "F:\\AssetManagement\\DataModel\\Asset.cs",
-              "RelativeToolTip": "DataModel\\Asset.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAswAsAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-22T04:04:56.725Z",
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\MaintenanceRequest\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\MaintenanceRequest\\Create.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\MaintenanceRequest\\Create.cshtml",
+              "RelativeToolTip": "Views\\MaintenanceRequest\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T17:05:24.062Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "DistributedAsset.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\DistributedAsset.cs",
-              "RelativeDocumentMoniker": "DataModel\\DistributedAsset.cs",
-              "ToolTip": "F:\\AssetManagement\\DataModel\\DistributedAsset.cs",
-              "RelativeToolTip": "DataModel\\DistributedAsset.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAIAAAAAAAAAA==",
+              "Title": "MaintenanceRequestController.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\MaintenanceRequestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MaintenanceRequestController.cs",
+              "ToolTip": "F:\\AssetManagement\\Controllers\\MaintenanceRequestController.cs",
+              "RelativeToolTip": "Controllers\\MaintenanceRequestController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwHMAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T14:50:14.161Z",
+              "WhenOpened": "2026-01-08T16:32:31.865Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Notification.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Notification.cs",
-              "RelativeDocumentMoniker": "DataModel\\Notification.cs",
-              "ToolTip": "F:\\AssetManagement\\DataModel\\Notification.cs",
-              "RelativeToolTip": "DataModel\\Notification.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "MaintenanceRequestVM.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Models\\Maintenance\\MaintenanceRequestVM.cs",
+              "RelativeDocumentMoniker": "Models\\Maintenance\\MaintenanceRequestVM.cs",
+              "ToolTip": "F:\\AssetManagement\\Models\\Maintenance\\MaintenanceRequestVM.cs",
+              "RelativeToolTip": "Models\\Maintenance\\MaintenanceRequestVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-28T14:51:07.617Z",
+              "WhenOpened": "2026-01-08T16:58:45.14Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "QRCode.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\QRCode.cs",
-              "RelativeDocumentMoniker": "DataModel\\QRCode.cs",
-              "ToolTip": "F:\\AssetManagement\\DataModel\\QRCode.cs",
-              "RelativeToolTip": "DataModel\\QRCode.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-22T04:30:41.253Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "F:\\AssetManagement\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
-              "ToolTip": "F:\\AssetManagement\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-23T14:06:07.26Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "_LoginPartial.cshtml",
-              "DocumentMoniker": "F:\\AssetManagement\\Views\\Shared\\_LoginPartial.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
-              "ToolTip": "F:\\AssetManagement\\Views\\Shared\\_LoginPartial.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAAAOgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-16T03:59:54.632Z"
+              "WhenOpened": "2025-11-15T15:09:34.006Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "_Layout.cshtml.css",
-              "DocumentMoniker": "F:\\AssetManagement\\Views\\Shared\\_Layout.cshtml.css",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml.css",
-              "ToolTip": "F:\\AssetManagement\\Views\\Shared\\_Layout.cshtml.css",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml.css",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-02T04:19:48.538Z"
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T07:28:49.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MaintenanceAssignmentController.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\MaintenanceAssignmentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MaintenanceAssignmentController.cs",
+              "ToolTip": "F:\\AssetManagement\\Controllers\\MaintenanceAssignmentController.cs",
+              "RelativeToolTip": "Controllers\\MaintenanceAssignmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:36:58.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employee\\Create.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T05:36:23.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportController.cs",
+              "ToolTip": "F:\\AssetManagement\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "Controllers\\ReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:08:08.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RoleTestController.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\RoleTestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RoleTestController.cs",
+              "ToolTip": "F:\\AssetManagement\\Controllers\\RoleTestController.cs",
+              "RelativeToolTip": "Controllers\\RoleTestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T21:33:15.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Employee.cs",
+              "RelativeDocumentMoniker": "DataModel\\Employee.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\Employee.cs",
+              "RelativeToolTip": "DataModel\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:50:31.219Z"
             },
             {
               "$type": "Document",
@@ -369,25 +525,25 @@
               "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
               "ToolTip": "F:\\AssetManagement\\Controllers\\EmployeeController.cs",
               "RelativeToolTip": "Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAAAC4AAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAzwAoAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-03T15:10:11.537Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "F:\\AssetManagement\\Views\\Department\\Delete.cshtml",
-              "RelativeDocumentMoniker": "Views\\Department\\Delete.cshtml",
-              "ToolTip": "F:\\AssetManagement\\Views\\Department\\Delete.cshtml",
-              "RelativeToolTip": "Views\\Department\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-03T15:00:39.888Z"
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "F:\\AssetManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T20:37:13.131Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "Index.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
@@ -399,43 +555,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "F:\\AssetManagement\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "F:\\AssetManagement\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-15T06:15:15.418Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "F:\\AssetManagement\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "F:\\AssetManagement\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAHkAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-15T15:09:34.006Z"
+              "DocumentIndex": 15,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "F:\\AssetManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T06:51:16.733Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
-              "Title": "custom.css",
-              "DocumentMoniker": "F:\\AssetManagement\\wwwroot\\css\\custom.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\custom.css",
-              "ToolTip": "F:\\AssetManagement\\wwwroot\\css\\custom.css",
-              "RelativeToolTip": "wwwroot\\css\\custom.css",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAowJ4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-01T16:28:28.535Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -447,7 +579,547 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MaintenanceReportController.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\MaintenanceReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MaintenanceReportController.cs",
+              "ToolTip": "F:\\AssetManagement\\Controllers\\MaintenanceReportController.cs",
+              "RelativeToolTip": "Controllers\\MaintenanceReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:37:33.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MaintenanceReport.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\MaintenanceReport.cs",
+              "RelativeDocumentMoniker": "DataModel\\MaintenanceReport.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\MaintenanceReport.cs",
+              "RelativeToolTip": "DataModel\\MaintenanceReport.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:27:43.291Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 19,
+              "Title": "MaintenanceRequest.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\MaintenanceRequest.cs",
+              "RelativeDocumentMoniker": "DataModel\\MaintenanceRequest.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\MaintenanceRequest.cs",
+              "RelativeToolTip": "DataModel\\MaintenanceRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:26:56.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\DistributedAsset\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\DistributedAsset\\Edit.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\DistributedAsset\\Edit.cshtml",
+              "RelativeToolTip": "Views\\DistributedAsset\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T15:29:53.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\DistributedAsset\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\DistributedAsset\\Index.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\DistributedAsset\\Index.cshtml",
+              "RelativeToolTip": "Views\\DistributedAsset\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T15:30:16.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\DistributedAsset\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\DistributedAsset\\Details.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\DistributedAsset\\Details.cshtml",
+              "RelativeToolTip": "Views\\DistributedAsset\\Details.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T15:29:29.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\DistributedAsset\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\DistributedAsset\\Delete.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\DistributedAsset\\Delete.cshtml",
+              "RelativeToolTip": "Views\\DistributedAsset\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T15:29:19.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\DistributedAsset\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\DistributedAsset\\Create.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\DistributedAsset\\Create.cshtml",
+              "RelativeToolTip": "Views\\DistributedAsset\\Create.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T14:45:44.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Assign.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\MaintenanceAssignment\\Assign.cshtml",
+              "RelativeDocumentMoniker": "Views\\MaintenanceAssignment\\Assign.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\MaintenanceAssignment\\Assign.cshtml",
+              "RelativeToolTip": "Views\\MaintenanceAssignment\\Assign.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T17:04:19.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MaintenanceAssignment.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\MaintenanceAssignment.cs",
+              "RelativeDocumentMoniker": "DataModel\\MaintenanceAssignment.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\MaintenanceAssignment.cs",
+              "RelativeToolTip": "DataModel\\MaintenanceAssignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:27:17.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MaintenanceReportVM.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Models\\Maintenance\\MaintenanceReportVM.cs",
+              "RelativeDocumentMoniker": "Models\\Maintenance\\MaintenanceReportVM.cs",
+              "ToolTip": "F:\\AssetManagement\\Models\\Maintenance\\MaintenanceReportVM.cs",
+              "RelativeToolTip": "Models\\Maintenance\\MaintenanceReportVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:59:30.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MaintenanceAssignmentVM.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Models\\Maintenance\\MaintenanceAssignmentVM.cs",
+              "RelativeDocumentMoniker": "Models\\Maintenance\\MaintenanceAssignmentVM.cs",
+              "ToolTip": "F:\\AssetManagement\\Models\\Maintenance\\MaintenanceAssignmentVM.cs",
+              "RelativeToolTip": "Models\\Maintenance\\MaintenanceAssignmentVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T16:59:14.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Asset.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Asset.cs",
+              "RelativeDocumentMoniker": "DataModel\\Asset.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\Asset.cs",
+              "RelativeToolTip": "DataModel\\Asset.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:04:56.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Asset\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Asset\\Create.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Asset\\Create.cshtml",
+              "RelativeToolTip": "Views\\Asset\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T05:09:44.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Asset\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Asset\\Index.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Asset\\Index.cshtml",
+              "RelativeToolTip": "Views\\Asset\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T05:04:38.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Asset\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Asset\\Edit.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Asset\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Asset\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T07:26:12.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T03:59:54.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DistributedAssetController.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\DistributedAssetController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DistributedAssetController.cs",
+              "ToolTip": "F:\\AssetManagement\\Controllers\\DistributedAssetController.cs",
+              "RelativeToolTip": "Controllers\\DistributedAssetController.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAWwPgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T15:04:24.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "F:\\AssetManagement\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-02T04:19:48.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\MaintenanceRequest\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\MaintenanceRequest\\Index.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\MaintenanceRequest\\Index.cshtml",
+              "RelativeToolTip": "Views\\MaintenanceRequest\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T17:05:07.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\AssetManagement\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "F:\\AssetManagement\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-23T14:06:07.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "F:\\AssetManagement\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T06:12:47.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20260109091057_FixMaintenanceAssignment.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20260109091057_FixMaintenanceAssignment.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20260109091057_FixMaintenanceAssignment.cs",
+              "ToolTip": "F:\\AssetManagement\\Data\\Migrations\\20260109091057_FixMaintenanceAssignment.cs",
+              "RelativeToolTip": "Data\\Migrations\\20260109091057_FixMaintenanceAssignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T09:10:57.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\MaintenanceReport\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\MaintenanceReport\\Create.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\MaintenanceReport\\Create.cshtml",
+              "RelativeToolTip": "Views\\MaintenanceReport\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T17:04:53.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "20260109084455_AddMaintenanceAssignmentAndReport.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20260109084455_AddMaintenanceAssignmentAndReport.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20260109084455_AddMaintenanceAssignmentAndReport.cs",
+              "ToolTip": "F:\\AssetManagement\\Data\\Migrations\\20260109084455_AddMaintenanceAssignmentAndReport.cs",
+              "RelativeToolTip": "Data\\Migrations\\20260109084455_AddMaintenanceAssignmentAndReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T08:44:55.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employee\\Index.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:59:44.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "20260108174829_AddEngineerToMaintenanceReport.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20260108174829_AddEngineerToMaintenanceReport.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20260108174829_AddEngineerToMaintenanceReport.cs",
+              "ToolTip": "F:\\AssetManagement\\Data\\Migrations\\20260108174829_AddEngineerToMaintenanceReport.cs",
+              "RelativeToolTip": "Data\\Migrations\\20260108174829_AddEngineerToMaintenanceReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T17:48:30.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20260108173533_FixMaintenanceRequestEmployeeLink.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20260108173533_FixMaintenanceRequestEmployeeLink.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20260108173533_FixMaintenanceRequestEmployeeLink.cs",
+              "ToolTip": "F:\\AssetManagement\\Data\\Migrations\\20260108173533_FixMaintenanceRequestEmployeeLink.cs",
+              "RelativeToolTip": "Data\\Migrations\\20260108173533_FixMaintenanceRequestEmployeeLink.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T17:35:34.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NotificationController.cs",
+              "ToolTip": "F:\\AssetManagement\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "Controllers\\NotificationController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAADwv3sAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T04:59:49.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "QRCode.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\QRCode.cs",
+              "RelativeDocumentMoniker": "DataModel\\QRCode.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\QRCode.cs",
+              "RelativeToolTip": "DataModel\\QRCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:30:41.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Notification.cs",
+              "RelativeDocumentMoniker": "DataModel\\Notification.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\Notification.cs",
+              "RelativeToolTip": "DataModel\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:51:07.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AssetDistribution.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Report\\AssetDistribution.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\AssetDistribution.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Report\\AssetDistribution.cshtml",
+              "RelativeToolTip": "Views\\Report\\AssetDistribution.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T14:16:13.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20260108153523_Report.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20260108153523_Report.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20260108153523_Report.cs",
+              "ToolTip": "F:\\AssetManagement\\Data\\Migrations\\20260108153523_Report.cs",
+              "RelativeToolTip": "Data\\Migrations\\20260108153523_Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:35:23.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AssetDistributionReportVM.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Models\\Report\\AssetDistributionReportVM.cs",
+              "RelativeDocumentMoniker": "Models\\Report\\AssetDistributionReportVM.cs",
+              "ToolTip": "F:\\AssetManagement\\Models\\Report\\AssetDistributionReportVM.cs",
+              "RelativeToolTip": "Models\\Report\\AssetDistributionReportVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:02:59.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\QRCode\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\QRCode\\Index.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\QRCode\\Index.cshtml",
+              "RelativeToolTip": "Views\\QRCode\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T07:02:39.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Department\\Index.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:56:42.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Index.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:53:26.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Notification\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Notification\\Index.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Notification\\Index.cshtml",
+              "RelativeToolTip": "Views\\Notification\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T15:53:50.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20260105153142_UpdateDistributedAssetLifecycle.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20260105153142_UpdateDistributedAssetLifecycle.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20260105153142_UpdateDistributedAssetLifecycle.cs",
+              "ToolTip": "F:\\AssetManagement\\Data\\Migrations\\20260105153142_UpdateDistributedAssetLifecycle.cs",
+              "RelativeToolTip": "Data\\Migrations\\20260105153142_UpdateDistributedAssetLifecycle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T15:31:43.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Department.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Department.cs",
+              "RelativeDocumentMoniker": "DataModel\\Department.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\Department.cs",
+              "RelativeToolTip": "DataModel\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:49:50.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Category.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\Category.cs",
+              "RelativeDocumentMoniker": "DataModel\\Category.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\Category.cs",
+              "RelativeToolTip": "DataModel\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:44:33.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DistributedAsset.cs",
+              "DocumentMoniker": "F:\\AssetManagement\\DataModel\\DistributedAsset.cs",
+              "RelativeDocumentMoniker": "DataModel\\DistributedAsset.cs",
+              "ToolTip": "F:\\AssetManagement\\DataModel\\DistributedAsset.cs",
+              "RelativeToolTip": "DataModel\\DistributedAsset.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T14:50:14.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "F:\\AssetManagement\\Views\\Department\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Department\\Delete.cshtml",
+              "ToolTip": "F:\\AssetManagement\\Views\\Department\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Department\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T15:00:39.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\AssetManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "F:\\AssetManagement\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-15T06:15:15.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "custom.css",
+              "DocumentMoniker": "F:\\AssetManagement\\wwwroot\\css\\custom.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\custom.css",
+              "ToolTip": "F:\\AssetManagement\\wwwroot\\css\\custom.css",
+              "RelativeToolTip": "wwwroot\\css\\custom.css",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAowJ4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-01T16:28:28.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
               "Title": "site.css",
               "DocumentMoniker": "F:\\AssetManagement\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
@@ -459,7 +1131,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 62,
               "Title": "signalr-client.js",
               "DocumentMoniker": "F:\\AssetManagement\\wwwroot\\js\\signalr-client.js",
               "RelativeDocumentMoniker": "wwwroot\\js\\signalr-client.js",
@@ -471,19 +1143,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "F:\\AssetManagement\\Views\\Asset\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Asset\\Index.cshtml",
-              "ToolTip": "F:\\AssetManagement\\Views\\Asset\\Index.cshtml",
-              "RelativeToolTip": "Views\\Asset\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-22T05:04:38.774Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 61,
               "Title": "site.js",
               "DocumentMoniker": "F:\\AssetManagement\\wwwroot\\js\\site.js",
               "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
@@ -495,7 +1155,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 64,
               "Title": "signalr.js",
               "DocumentMoniker": "F:\\AssetManagement\\wwwroot\\lib\\signalr\\dist\\browser\\signalr.js",
               "RelativeDocumentMoniker": "wwwroot\\lib\\signalr\\dist\\browser\\signalr.js",
@@ -507,19 +1167,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "F:\\AssetManagement\\Views\\Asset\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Views\\Asset\\Edit.cshtml",
-              "ToolTip": "F:\\AssetManagement\\Views\\Asset\\Edit.cshtml",
-              "RelativeToolTip": "Views\\Asset\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-29T07:26:12.481Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 65,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Views\\Asset\\Delete.cshtml",
               "RelativeDocumentMoniker": "Views\\Asset\\Delete.cshtml",
@@ -531,19 +1179,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "F:\\AssetManagement\\Views\\Asset\\Create.cshtml",
-              "RelativeDocumentMoniker": "Views\\Asset\\Create.cshtml",
-              "ToolTip": "F:\\AssetManagement\\Views\\Asset\\Create.cshtml",
-              "RelativeToolTip": "Views\\Asset\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-22T05:09:44.118Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 66,
               "Title": "NotificationHub.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Hubs\\NotificationHub.cs",
               "RelativeDocumentMoniker": "Hubs\\NotificationHub.cs",
@@ -555,43 +1191,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "F:\\AssetManagement\\Views\\Employee\\Create.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employee\\Create.cshtml",
-              "ToolTip": "F:\\AssetManagement\\Views\\Employee\\Create.cshtml",
-              "RelativeToolTip": "Views\\Employee\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-27T05:36:23.713Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ToolTip": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAC4AAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-15T07:28:49.756Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "Login.cshtml.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
-              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
-              "ToolTip": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
-              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAA1wG0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-23T05:57:37.809Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 67,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Views\\Category\\Edit.cshtml",
               "RelativeDocumentMoniker": "Views\\Category\\Edit.cshtml",
@@ -603,19 +1203,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "NotificationController.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\Controllers\\NotificationController.cs",
-              "RelativeDocumentMoniker": "Controllers\\NotificationController.cs",
-              "ToolTip": "F:\\AssetManagement\\Controllers\\NotificationController.cs",
-              "RelativeToolTip": "Controllers\\NotificationController.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAmwKsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-23T04:59:49.62Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 68,
               "Title": "Error.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Views\\Shared\\Error.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
@@ -627,7 +1215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 69,
               "Title": "_ValidationScriptsPartial.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
@@ -639,7 +1227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 70,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
@@ -651,7 +1239,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 71,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
@@ -663,19 +1251,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "F:\\AssetManagement\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
-              "ToolTip": "F:\\AssetManagement\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-15T06:51:16.733Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 72,
               "Title": "20251129061609_V2.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20251129061609_V2.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251129061609_V2.cs",
@@ -687,7 +1263,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 73,
               "Title": "20251128153806_V1.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20251128153806_V1.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251128153806_V1.cs",
@@ -699,7 +1275,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 74,
               "Title": "20251125152057_Asset.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20251125152057_Asset.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251125152057_Asset.cs",
@@ -711,7 +1287,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 75,
               "Title": "Register.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
@@ -723,7 +1299,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 79,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
@@ -735,7 +1311,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 76,
               "Title": "Index.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
@@ -747,7 +1323,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 77,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
@@ -759,7 +1335,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 78,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "F:\\AssetManagement\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
@@ -771,7 +1347,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 80,
               "Title": "20251115071851_IdentitySetup.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20251115071851_IdentitySetup.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251115071851_IdentitySetup.cs",
@@ -783,7 +1359,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 81,
               "Title": "20251115061817_Initialmigration.cs",
               "DocumentMoniker": "F:\\AssetManagement\\Data\\Migrations\\20251115061817_Initialmigration.cs",
               "RelativeDocumentMoniker": "Data\\Migrations\\20251115061817_Initialmigration.cs",

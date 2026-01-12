@@ -1,15 +1,16 @@
 using System;
-using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using AssetManagement.Data;
 using AssetManagement.DataModel;
 
+using Microsoft.AspNetCore.Authorization;
+
 namespace AssetManagement.Controllers
 {
+    [Authorize]
     public class NotificationController : Controller
     {
         private readonly ApplicationDbContext _context;
@@ -19,123 +20,113 @@ namespace AssetManagement.Controllers
             _context = context;
         }
 
-        // GET: Notification
+        // ========================= INDEX =========================
+        // Shows all notifications (latest first)
         public async Task<IActionResult> Index()
         {
-            return View(await _context.Notifications.ToListAsync());
+            var notifications = await _context.Notifications
+                .OrderByDescending(n => n.CreatedAt)
+                .ToListAsync();
+
+            return View(notifications);
         }
 
-        // GET: Notification/Details/5
+        // ========================= DETAILS =========================
         public async Task<IActionResult> Details(Guid? id)
         {
             if (id == null)
-            {
                 return NotFound();
-            }
 
             var notification = await _context.Notifications
-                .FirstOrDefaultAsync(m => m.NotificationId == id);
+                .FirstOrDefaultAsync(n => n.NotificationId == id);
+
             if (notification == null)
-            {
                 return NotFound();
-            }
 
             return View(notification);
         }
 
-        // GET: Notification/Create
+        // ========================= MARK SINGLE AS READ =========================
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> MarkAsRead(Guid id)
+        {
+            var notification = await _context.Notifications.FindAsync(id);
+            if (notification != null && !notification.IsRead)
+            {
+                notification.IsRead = true;
+                await _context.SaveChangesAsync();
+            }
+
+            return RedirectToAction(nameof(Index));
+        }
+
+        // ========================= MARK ALL AS READ =========================
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> MarkAllAsRead()
+        {
+            var unreadNotifications = await _context.Notifications
+                .Where(n => !n.IsRead)
+                .ToListAsync();
+
+            foreach (var notification in unreadNotifications)
+            {
+                notification.IsRead = true;
+            }
+
+            await _context.SaveChangesAsync();
+            return RedirectToAction(nameof(Index));
+        }
+
+        // ========================= UNREAD COUNT (FOR BELL ICON) =========================
+        [HttpGet]
+        public async Task<IActionResult> GetUnreadCount()
+        {
+            var count = await _context.Notifications
+                .CountAsync(n => !n.IsRead);
+
+            return Json(count);
+        }
+
+        // ========================= CREATE (OPTIONAL / ADMIN ONLY) =========================
         public IActionResult Create()
         {
             return View();
         }
 
-        // POST: Notification/Create
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create([Bind("NotificationId,Message,ActionType,Module,IsRead,CreatedAt")] Notification notification)
+        public async Task<IActionResult> Create(Notification notification)
         {
-            if (ModelState.IsValid)
-            {
-                notification.NotificationId = Guid.NewGuid();
-                _context.Add(notification);
-                await _context.SaveChangesAsync();
-                return RedirectToAction(nameof(Index));
-            }
-            return View(notification);
+            if (!ModelState.IsValid)
+                return View(notification);
+
+            notification.NotificationId = Guid.NewGuid();
+            notification.CreatedAt = DateTime.Now;
+            notification.IsRead = false;
+
+            _context.Notifications.Add(notification);
+            await _context.SaveChangesAsync();
+
+            return RedirectToAction(nameof(Index));
         }
 
-        // GET: Notification/Edit/5
-        public async Task<IActionResult> Edit(Guid? id)
-        {
-            if (id == null)
-            {
-                return NotFound();
-            }
-
-            var notification = await _context.Notifications.FindAsync(id);
-            if (notification == null)
-            {
-                return NotFound();
-            }
-            return View(notification);
-        }
-
-        // POST: Notification/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Edit(Guid id, [Bind("NotificationId,Message,ActionType,Module,IsRead,CreatedAt")] Notification notification)
-        {
-            if (id != notification.NotificationId)
-            {
-                return NotFound();
-            }
-
-            if (ModelState.IsValid)
-            {
-                try
-                {
-                    _context.Update(notification);
-                    await _context.SaveChangesAsync();
-                    return RedirectToAction(nameof(Index));
-                }
-                catch (DbUpdateConcurrencyException)
-                {
-                    if (!NotificationExists(notification.NotificationId))
-                    {
-                        return NotFound();
-                    }
-                    else
-                    {
-                        throw;
-                    }
-                }
-            }
-            return View(notification);
-        }
-
-        // GET: Notification/Delete/5
+        // ========================= DELETE (OPTIONAL) =========================
         public async Task<IActionResult> Delete(Guid? id)
         {
             if (id == null)
-            {
                 return NotFound();
-            }
 
             var notification = await _context.Notifications
-                .FirstOrDefaultAsync(m => m.NotificationId == id);
+                .FirstOrDefaultAsync(n => n.NotificationId == id);
+
             if (notification == null)
-            {
                 return NotFound();
-            }
 
             return View(notification);
         }
 
-        // POST: Notification/Delete/5
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(Guid id)
@@ -145,27 +136,9 @@ namespace AssetManagement.Controllers
             {
                 _context.Notifications.Remove(notification);
                 await _context.SaveChangesAsync();
-                return RedirectToAction(nameof(Index));
             }
-            return RedirectToAction(nameof(Index));
-        }
 
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> MarkAsRead(Guid id)
-        {
-            var notification = await _context.Notifications.FindAsync(id);
-            if (notification != null)
-            {
-                notification.IsRead = true;
-                await _context.SaveChangesAsync();
-            }
             return RedirectToAction(nameof(Index));
-        }
-
-        private bool NotificationExists(Guid id)
-        {
-            return _context.Notifications.Any(e => e.NotificationId == id);
         }
     }
 }

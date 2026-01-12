@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Assign Maintenance Engineer";
+}
+
+<h2>Assign Maintenance Engineer</h2>
+
+<form asp-action="Assign" method="post">
+    <input type="hidden" name="requestId" value="@ViewBag.RequestId" />
+
+    <div class="mb-3">
+        <label class="form-label">Select Engineer</label>
+        <select name="engineerId"
+                class="form-control"
+                asp-items="ViewBag.EngineerId">
+            <option value="">-- Select Engineer --</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Assign</button>
+    <a asp-controller="MaintenanceRequest"
+       asp-action="Index"
+       class="btn btn-secondary">
+        Cancel
+    </a>
+</form>

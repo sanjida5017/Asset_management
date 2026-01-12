@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿
+using System.ComponentModel.DataAnnotations;
 using AssetManagement.Attributes;
 using Microsoft.AspNetCore.Mvc;
 
@@ -6,6 +7,9 @@ namespace AssetManagement.DataModel
 {
     public class Employee
     {
+        public string? ApplicationUserId { get; set; } // FK to AspNetUsers.Id
+
+
         [Key]
         [Display(Name = "Employee ID")]
         [Remote("IsEmployeeIdUnique", "Employee", ErrorMessage = "Employee ID already exists.")]
@@ -52,6 +56,8 @@ namespace AssetManagement.DataModel
        
         [Display(Name = "Designation")]
         public string? JobTitle { get; set; }
+
+
         public bool IsActive { get; set; } = true;
     }
 }

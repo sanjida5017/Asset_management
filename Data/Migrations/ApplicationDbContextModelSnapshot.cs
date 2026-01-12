@@ -70,7 +70,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasKey("AssetId");
 
-                    b.ToTable("Assets", (string)null);
+                    b.ToTable("Assets");
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.Category", b =>
@@ -88,7 +88,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasKey("CategoryId");
 
-                    b.ToTable("Categories", (string)null);
+                    b.ToTable("Categories");
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.Department", b =>
@@ -114,7 +114,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasKey("DepartmentId");
 
-                    b.ToTable("Departments", (string)null);
+                    b.ToTable("Departments");
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.DistributedAsset", b =>
@@ -138,7 +138,14 @@ namespace AssetManagement.Data.Migrations
                     b.Property<DateTime?>("EndDate")
                         .HasColumnType("datetime2");
 
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("bit");
+
                     b.Property<string>("Notes")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("DistributedAssetId");
@@ -149,7 +156,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasIndex("EmployeeId");
 
-                    b.ToTable("DistributedAssets", (string)null);
+                    b.ToTable("DistributedAssets");
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.Employee", b =>
@@ -164,6 +171,10 @@ namespace AssetManagement.Data.Migrations
 
                     b.Property<int>("Age")
                         .HasColumnType("int");
+
+                    b.Property<string>("ApplicationUserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<DateTime>("Birthdate")
                         .HasColumnType("datetime2");
@@ -201,7 +212,94 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasIndex("DepartmentId");
 
-                    b.ToTable("Employees", (string)null);
+                    b.ToTable("Employees");
+                });
+
+            modelBuilder.Entity("AssetManagement.DataModel.MaintenanceAssignment", b =>
+                {
+                    b.Property<Guid>("MaintenanceAssignmentId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime>("AssignedDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<Guid>("EngineerId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("MaintenanceRequestId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.HasKey("MaintenanceAssignmentId");
+
+                    b.HasIndex("EngineerId");
+
+                    b.HasIndex("MaintenanceRequestId");
+
+                    b.ToTable("MaintenanceAssignments");
+                });
+
+            modelBuilder.Entity("AssetManagement.DataModel.MaintenanceReport", b =>
+                {
+                    b.Property<Guid>("MaintenanceReportId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime>("CompletedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<decimal>("Cost")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<Guid>("EngineerId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("MaintenanceRequestId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("WorkDone")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("MaintenanceReportId");
+
+                    b.HasIndex("EngineerId");
+
+                    b.HasIndex("MaintenanceRequestId");
+
+                    b.ToTable("MaintenanceReports");
+                });
+
+            modelBuilder.Entity("AssetManagement.DataModel.MaintenanceRequest", b =>
+                {
+                    b.Property<Guid>("MaintenanceRequestId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("AssetId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("IssueDescription")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<Guid>("RequestedByEmployeeId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("MaintenanceRequestId");
+
+                    b.HasIndex("AssetId");
+
+                    b.HasIndex("RequestedByEmployeeId");
+
+                    b.ToTable("MaintenanceRequests");
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.Notification", b =>
@@ -228,7 +326,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasKey("NotificationId");
 
-                    b.ToTable("Notifications", (string)null);
+                    b.ToTable("Notifications");
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.QRCode", b =>
@@ -256,7 +354,7 @@ namespace AssetManagement.Data.Migrations
 
                     b.HasIndex("AssetId");
 
-                    b.ToTable("QRCodes", (string)null);
+                    b.ToTable("QRCodes");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
@@ -491,6 +589,63 @@ namespace AssetManagement.Data.Migrations
                         .HasForeignKey("DepartmentId");
 
                     b.Navigation("Department");
+                });
+
+            modelBuilder.Entity("AssetManagement.DataModel.MaintenanceAssignment", b =>
+                {
+                    b.HasOne("AssetManagement.DataModel.Employee", "Engineer")
+                        .WithMany()
+                        .HasForeignKey("EngineerId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("AssetManagement.DataModel.MaintenanceRequest", "MaintenanceRequest")
+                        .WithMany()
+                        .HasForeignKey("MaintenanceRequestId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Engineer");
+
+                    b.Navigation("MaintenanceRequest");
+                });
+
+            modelBuilder.Entity("AssetManagement.DataModel.MaintenanceReport", b =>
+                {
+                    b.HasOne("AssetManagement.DataModel.Employee", "Engineer")
+                        .WithMany()
+                        .HasForeignKey("EngineerId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("AssetManagement.DataModel.MaintenanceRequest", "MaintenanceRequest")
+                        .WithMany()
+                        .HasForeignKey("MaintenanceRequestId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Engineer");
+
+                    b.Navigation("MaintenanceRequest");
+                });
+
+            modelBuilder.Entity("AssetManagement.DataModel.MaintenanceRequest", b =>
+                {
+                    b.HasOne("AssetManagement.DataModel.Asset", "Asset")
+                        .WithMany()
+                        .HasForeignKey("AssetId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("AssetManagement.DataModel.Employee", "RequestedByEmployee")
+                        .WithMany()
+                        .HasForeignKey("RequestedByEmployeeId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Asset");
+
+                    b.Navigation("RequestedByEmployee");
                 });
 
             modelBuilder.Entity("AssetManagement.DataModel.QRCode", b =>

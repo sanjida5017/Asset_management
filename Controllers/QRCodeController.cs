@@ -11,8 +11,11 @@ using AssetManagement.Services;
 using Microsoft.AspNetCore.SignalR;
 using AssetManagement.Hubs;
 
+using Microsoft.AspNetCore.Authorization;
+
 namespace AssetManagement.Controllers
 {
+    [Authorize(Roles = "Admin")]
     public class QRCodeController : Controller
     {
         private readonly ApplicationDbContext _context;
